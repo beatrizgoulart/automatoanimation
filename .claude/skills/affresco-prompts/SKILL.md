@@ -15,6 +15,8 @@ Esta skill resume dois guias do Notion da Bia:
 - **Affresco Studios: guia de estética** (v5.2, 08/12/2026): https://app.notion.com/p/42cbd3ce956b8153999eca48d173ac97
 - **Affresco Studios: guia de direção** (v1.1, 08/12/2026): https://app.notion.com/p/42dbd3ce956b81829027cdce05b3b3fb
 
+- **Moodboard "Estética 3D em Afresco"** no Canva (8 páginas, com as imagens de referência na pasta "Affresco – referências"): https://canva.link/k8i61xigvqsu5fh. É a referência visual do acabamento; o resumo dele está em `references/checklist.md`.
+
 Se o conector do Notion estiver disponível e o pedido for algo que vai virar geração de verdade, abra o guia de estética e confira a versão. Se for mais nova que a 5.2, siga o Notion e avise a Bia que a skill precisa ser atualizada. Quando os dois guias falarem da mesma coisa, o de estética manda na superfície (o afresco) e o de direção manda na luz, no mundo, na roupa e na história.
 
 ## Arquivos de referência (leia conforme a necessidade)

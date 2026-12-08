@@ -46,3 +46,16 @@ Fonte: guia de estética v5.1 (seção 8) + guia de direção v1.1 (seção 6). 
 | Rosto genérico de IA | Campo Personagem: traço caricato e assimetria; anexar sketch da Bia |
 | Cena confusa | Campo Ação: um gesto só; tirar ações extras do fundo |
 | Personagem diferente entre quadros | Texto fixo da ficha mudou: voltar ao texto aprovado palavra por palavra |
+
+## O acabamento, pelo moodboard do Canva
+
+O que olhar em cada quadro, página por página do moodboard "Estética 3D em Afresco":
+1. **Superfície (Giotto, Fra Angelico, Piero):** cor que parece absorvida pela cal, pigmento mate e calcário, sem contorno preto, sombras claras.
+2. **Textura de cal e pincelada:** o grão do intonaco, hachuras finas na pele e no tecido, recém-pintado e nunca envelhecido.
+3. **Forma e luz (Robô Selvagem, Gato de Botas 2, Croissant Heist, Arcane):** pinceladas que substituem o detalhe fotográfico, luz cinematográfica realista, modelagem 3D esculpida.
+4. **Pele e rosto:** pinceladas visíveis que constroem volume, olhos que carregam expressão, transições suaves, nada de plástico.
+5. **Paleta e luz da manhã:** luz dourada que revela a textura, sombras quentes e leves.
+6. **Personagem pintado (O Quadro):** personagens que parecem feitos de tinta, entre pintura e realidade.
+7. **O que evitar:** contraste duro, afresco rachado, CG brilhante sem textura, neon.
+
+A frase-chave do acabamento: **pinceladas que substituem o detalhe fotográfico.** Se um quadro tem poros, fios de cabelo ou fibras de tecido desenhados um a um, ele está fotográfico demais; o detalhe deve vir da pincelada.
