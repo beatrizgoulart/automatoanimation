@@ -1,11 +1,11 @@
 # Blocos fixos (copiar sem alterar)
 
-Fonte: guia de estética v5.1, seção 6. Estes dois blocos são a parte do prompt que **nunca muda**, em nenhum filme. Copie exatamente como está, sem traduzir, resumir ou reordenar.
+Fonte: guia de estética v5.2, seção 6. Estes dois blocos são a parte do prompt que **nunca muda**, em nenhum filme. Copie exatamente como está, sem traduzir, resumir ou reordenar.
 
 ## Assinatura de afresco (vai no fim de todo prompt)
 
 ```
-stylized 3D animated feature film, sculpted rounded forms, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, vertical 9:16
+stylized 3D animated feature film, sculpted forms following the character's own shape language, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, vertical 9:16
 ```
 
 ## Negativo (campo negativo, ou no fim com "Avoid:" se a ferramenta não tiver campo negativo)

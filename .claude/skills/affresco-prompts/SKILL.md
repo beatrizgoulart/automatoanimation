@@ -12,10 +12,10 @@ Esta skill existe para uma coisa: **consistência**. A IA geradora não guarda o
 ## Fonte da verdade
 
 Esta skill resume dois guias do Notion da Bia:
-- **Affresco Studios: guia de estética** (v5.1, 08/12/2026): https://app.notion.com/p/42cbd3ce956b8153999eca48d173ac97
+- **Affresco Studios: guia de estética** (v5.2, 08/12/2026): https://app.notion.com/p/42cbd3ce956b8153999eca48d173ac97
 - **Affresco Studios: guia de direção** (v1.1, 08/12/2026): https://app.notion.com/p/42dbd3ce956b81829027cdce05b3b3fb
 
-Se o conector do Notion estiver disponível e o pedido for algo que vai virar geração de verdade, abra o guia de estética e confira a versão. Se for mais nova que a 5.1, siga o Notion e avise a Bia que a skill precisa ser atualizada. Quando os dois guias falarem da mesma coisa, o de estética manda na superfície (o afresco) e o de direção manda na luz, no mundo, na roupa e na história.
+Se o conector do Notion estiver disponível e o pedido for algo que vai virar geração de verdade, abra o guia de estética e confira a versão. Se for mais nova que a 5.2, siga o Notion e avise a Bia que a skill precisa ser atualizada. Quando os dois guias falarem da mesma coisa, o de estética manda na superfície (o afresco) e o de direção manda na luz, no mundo, na roupa e na história.
 
 ## Arquivos de referência (leia conforme a necessidade)
 
@@ -80,6 +80,7 @@ Se a Bia pedir várias cenas, repita a estrutura por cena e mantenha idênticos,
 - **Emoção antes de efeito.** Comece pensando no que a pessoa precisa sentir; a luz, o plano e o gesto servem a isso.
 - **De dia, com luz que vem de algum lugar.** Janela, sol baixo, lamparina. Noite só quando a história pedir, e sempre com luz para ver rosto e cor. A Bia rejeita imagem escura, sombria, pesada, lavada ou com pouca cor.
 - **Cor viva na medida certa.** Nem pálida, nem neon. Referência: Up, Robô Selvagem, La La Land. Sombras sempre coloridas.
+- **O mesmo acabamento em tudo.** Pele, roupa, cabelo, objetos e cenário recebem o mesmo 3D pintado à mão. A referência de finalização é o Robô Selvagem. O afresco não é um filtro só na pele: um tecido, uma parede ou uma árvore precisam mostrar a mesma pincelada.
 - **Fosco com vida.** Superfície fosca e calcária, com brilhos pontuais quentes nos olhos, na água, no metal e na janela.
 - **Recém-pintado, nunca ruína.** Nada de rachadura, descascado, sépia.
 - **Forma livre, pele fixa.** Veja a seção abaixo. O que se repete em todo personagem é o tratamento da superfície, não o formato do rosto ou do corpo.
@@ -128,7 +129,7 @@ Pedido: "Faz o prompt da Rute no campo, de Uma Só História."
 
 **Prompt**
 ```
-Medium wide shot, low angle. Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress, gathers barley stalks into the fold of her dress, pausing to wipe her forehead and smile when she finds a full bundle left on the ground. A barley field at early morning, reapers working in the background, a donkey nibbling the stalks, distant stone village. Low warm sun from the left, long soft shadows, dust in the light. Palette: lime white, pale ochre, golden barley, sage, pale blue sky, blue shadows. stylized 3D animated feature film, sculpted rounded forms, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, vertical 9:16
+Medium wide shot, low angle. Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress, gathers barley stalks into the fold of her dress, pausing to wipe her forehead and smile when she finds a full bundle left on the ground. A barley field at early morning, reapers working in the background, a donkey nibbling the stalks, distant stone village. Low warm sun from the left, long soft shadows, dust in the light. Palette: lime white, pale ochre, golden barley, sage, pale blue sky, blue shadows. stylized 3D animated feature film, sculpted forms following the character's own shape language, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, vertical 9:16
 ```
 
 **Negativo**
