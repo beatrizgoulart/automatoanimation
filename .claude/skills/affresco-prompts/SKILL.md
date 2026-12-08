@@ -44,7 +44,7 @@ O prompt é escrito em **inglês**, em frases corridas, seguindo os campos abaix
 |---|---|---|---|
 | 0 | Emoção | (não entra no prompt) | Uma linha em português, acima do prompt: o que a pessoa precisa sentir |
 | 1 | Plano | varia | Enquadramento e ângulo. Aberto com cara de 35 mm para lugar; close com cara de 50 mm f/1.8 para rosto. Câmera na altura do personagem pequeno quando houver criança, bicho ou objeto |
-| 2 | Personagem | **fixo por personagem** | Texto fixo da ficha, com o figurino daquela folha |
+| 2 | Personagem | **fixo por personagem** | Texto fixo da ficha, com o figurino daquela folha. A forma vem do sketch (ver "Forma livre, pele fixa") |
 | 3 | Ação | varia | **Um** gesto pequeno e cotidiano, **um** movimento claro, legível em 2 segundos |
 | 4 | Lugar | varia | Lugar real e vivido, com sinais de vida no fundo (objetos de uso, gente ao longe, um bicho) |
 | 5 | Luz | varia dentro da regra | Hora do dia, de onde vem a luz, temperatura, direção, atmosfera (névoa, poeira, vapor). Padrão: dia, luz quente e natural |
@@ -82,10 +82,26 @@ Se a Bia pedir várias cenas, repita a estrutura por cena e mantenha idênticos,
 - **Cor viva na medida certa.** Nem pálida, nem neon. Referência: Up, Robô Selvagem, La La Land. Sombras sempre coloridas.
 - **Fosco com vida.** Superfície fosca e calcária, com brilhos pontuais quentes nos olhos, na água, no metal e na janela.
 - **Recém-pintado, nunca ruína.** Nada de rachadura, descascado, sépia.
-- **Personagem caricato e expressivo**, silhueta reconhecível, roupa do dia a dia com personalidade. Nunca rosto perfeito e simétrico de IA.
+- **Forma livre, pele fixa.** Veja a seção abaixo. O que se repete em todo personagem é o tratamento da superfície, não o formato do rosto ou do corpo.
+- **Personagem expressivo**, silhueta reconhecível, roupa do dia a dia com personalidade. Nunca rosto perfeito e simétrico de IA.
 - **Cotidiano crível, limpo, não maximalista.** Riqueza de detalhe sim, excesso de estampa não.
 - **Filhos da Bia nunca são retratados**: personagens podem ser inspirados neles, nunca retratos.
 - **O limão escondido**: quando fizer sentido na cena, sugira (fora do prompt principal, como opção) onde a fatia de limão verde do logo pode aparecer escondida. Ela recebe a luz da cena, mas guarda o verde-limão.
+
+## Forma livre, pele fixa
+
+A Bia varia a forma dos personagens de propósito, e cada história pede uma linguagem de forma diferente. O estúdio **não** tem um tipo de rosto, nariz ou proporção padrão. O que é fixo é **como qualquer forma aparece na tela**: a cor de pigmento fosco, o grão de reboco, as hachuras que modelam o volume, as bordas sem contorno, as sombras coloridas, a luz realista e a nitidez.
+
+Linguagem de forma, para escolher conforme o personagem:
+- **Redondo:** fofo, acolhedor, inocente (bebês, bichos, avós, ajudantes).
+- **Quadrado:** seguro, firme, confiável, teimoso (pais, protetores, o velho rabugento).
+- **Triangular:** perigo, malícia, energia, ambição (vilões, travessos, heróis ágeis). Mesmo o vilão segue a regra do estúdio: pode ser ameaçador, mas nunca sombrio a ponto de escurecer a imagem.
+
+Como isso entra no prompt:
+1. **A forma vem do sketch da Bia.** Quando houver sketch anexado, escreva no campo Personagem: `following the shapes and proportions of the attached sketch`. Não descreva um formato de rosto que contradiga o sketch.
+2. **Sem sketch**, descreva a forma em palavras de linguagem de forma (`round soft face and body`, `square sturdy jaw and shoulders`, `angular pointed features, triangular silhouette`).
+3. **As referências @Af são de superfície, não de forma.** Ao anexá-las, diga na frase: `use the attached style references only for surface, color, brushwork and lighting, not for face or body shape`. Isso evita que a IA copie o rosto da imagem-mestre para todos os personagens.
+4. Dentro de **um mesmo filme**, o personagem mantém a forma da ficha dele (consistência de personagem). Entre filmes, a forma é livre.
 
 ## Vídeo: sempre a partir de imagem-chave
 

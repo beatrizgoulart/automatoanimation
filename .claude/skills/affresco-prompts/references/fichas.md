@@ -16,13 +16,13 @@ Quando montar uma ficha nova, entregue também a **linha `Palette:` pronta**, pa
 
 ## Ficha de personagem (character sheet)
 
-- Parte do **sketch da Bia** → a IA gera a versão 3D em afresco. O sketch é a base de todo personagem.
+- Parte do **sketch da Bia** → a IA gera a versão 3D em afresco. O sketch é a base de todo personagem e define a forma (redonda, quadrada, triangular ou mistura). A forma é livre entre filmes; a pele de afresco é sempre a mesma.
 - Giro: frente, 3/4, perfil e costas, numa mesma folha.
 - 6 expressões: neutro, alegria, tristeza, surpresa, cansaço, ternura.
 - Uma folha por figurino.
 - **Texto fixo de descrição em inglês**, sempre o mesmo, colado em todo prompt.
 
-Modelo do texto fixo (1 a 2 frases, nesta ordem): nome, idade/tipo, pele, cabelo, traço caricato da silhueta, figurino com tecido e cor da paleta.
+Modelo do texto fixo (1 a 2 frases, nesta ordem): nome, idade/tipo, linguagem de forma do corpo e do rosto (redonda, quadrada, angular), pele, cabelo, figurino com tecido e cor da paleta.
 
 > Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress
 
