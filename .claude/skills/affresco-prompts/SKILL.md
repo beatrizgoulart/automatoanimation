@@ -82,6 +82,7 @@ Se a Bia pedir várias cenas, repita a estrutura por cena e mantenha idênticos,
 - **Emoção antes de efeito.** Comece pensando no que a pessoa precisa sentir; a luz, o plano e o gesto servem a isso.
 - **De dia, com luz que vem de algum lugar.** Janela, sol baixo, lamparina. Noite só quando a história pedir, e sempre com luz para ver rosto e cor. A Bia rejeita imagem escura, sombria, pesada, lavada ou com pouca cor.
 - **Cor viva na medida certa.** Nem pálida, nem neon. Referência: Up, Robô Selvagem, La La Land. Sombras sempre coloridas.
+- **Referência não é alvo.** O estilo "3D em afresco" ainda não existe pronto: o Affresco está criando. Robô Selvagem, INK, Project 2nd, Gato de Botas 2 e Arcane são o que chega mais perto, não o que copiar. Por isso, nunca escreva nome de filme, estúdio ou artista no prompt ("in the style of…"). Descreva as qualidades (pincelada, grão de cal, hachura, luz) e deixe as imagens de referência só como apoio de superfície, cor e luz. Se um quadro sair parecendo um frame de outro filme, está errado, mesmo que bonito: a meta é parecer afresco que refresca.
 - **O mesmo acabamento em tudo.** Pele, roupa, cabelo, objetos e cenário recebem o mesmo 3D pintado à mão. A referência de finalização é o Robô Selvagem. O afresco não é um filtro só na pele: um tecido, uma parede ou uma árvore precisam mostrar a mesma pincelada.
 - **Fosco com vida.** Superfície fosca e calcária, com brilhos pontuais quentes nos olhos, na água, no metal e na janela.
 - **Recém-pintado, nunca ruína.** Nada de rachadura, descascado, sépia.
