@@ -32,6 +32,7 @@ O formato `vertical 9:16` no fim da assinatura pode virar outro (`horizontal 16:
 
 Sempre começam com `@Af`:
 - Em teste: `@AfSuperficie`, `@AfTextura`, `@AfFormaLuz`, `@AfPele`, `@AfManha`, `@AfPersonagem`
+- `@AfFormaLuz` é feita **só com imagens do Robô Selvagem**: é o acabamento que a Bia mais quer (pele, roupa e cenário pintados). Arcane fica numa pasta de apoio, fora do elemento, e só entra quando a cena pedir.
 - Depois de aprovadas: `@AfRosto`, `@AfMaos`, `@AfParede`, `@AfLimao` e `@AfFolhaEstilo` (as quatro juntas)
 
 Anexe sempre: o sketch da Bia (para personagens), a folha de estilo Affresco e a ficha do personagem.
