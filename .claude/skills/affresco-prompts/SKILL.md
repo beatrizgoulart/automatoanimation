@@ -26,6 +26,7 @@ Se o conector do Notion estiver disponível e o pedido for algo que vai virar ge
 - `references/direcao.md`: fotografia, lentes, direção de arte, figurino, roteiro e a estrutura de 1 minuto. Leia para cenas novas, roteiros e fichas.
 - `references/fichas.md`: modelos da ficha de direção de arte e da ficha de personagem, e os prompts das 4 imagens-mestre.
 - `references/checklist.md`: checklist de aprovação de quadro e o que evitar. Leia ao revisar uma imagem gerada.
+- `references/ferramentas.md`: como encaixar o prompt em **Nano Banana Pro, GPT Image 2, Seedream 5.0 e Seedance 2.5** (ordem, tamanho, referências, onde vai o negativo, custo e modelo barato de teste). Leia sempre que souber em qual ferramenta a Bia vai gerar; se ela não disser, pergunte ou use a tabela "Qual escolher".
 
 ## Antes de escrever: o que falta saber
 
