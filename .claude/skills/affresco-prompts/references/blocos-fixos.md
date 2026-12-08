@@ -32,7 +32,8 @@ O formato `vertical 9:16` no fim da assinatura pode virar outro (`horizontal 16:
 
 Sempre começam com `@Af`:
 - Em teste: `@AfSuperficie`, `@AfTextura`, `@AfFormaLuz`, `@AfPele`, `@AfManha`, `@AfPersonagem`
-- `@AfFormaLuz` é feita **só com imagens do Robô Selvagem**: é o acabamento que a Bia mais quer (pele, roupa e cenário pintados). Arcane fica numa pasta de apoio, fora do elemento, e só entra quando a cena pedir.
+- **Ordem de peso do acabamento:** (1) Robô Selvagem; (2) logo em seguida INK "Croissant Heist" e Project 2nd ("StashHat", "golden hour"); (3) apoio: Gato de Botas 2 e Arcane; (4) superfície: afrescos. A Project 2nd é 2D: vale para luz, cor, pincelada e pele, não para o volume.
+- `@AfFormaLuz` = 3 imagens do Robô Selvagem + 1 do Croissant Heist + 1 da Project 2nd. `@AfPele` inclui 1 rosto da Project 2nd (sardas, bochechas vivas). Arcane fica numa pasta de apoio, fora dos elementos, e só entra quando a cena pedir.
 - Depois de aprovadas: `@AfRosto`, `@AfMaos`, `@AfParede`, `@AfLimao` e `@AfFolhaEstilo` (as quatro juntas)
 
 Anexe sempre: o sketch da Bia (para personagens), a folha de estilo Affresco e a ficha do personagem.
