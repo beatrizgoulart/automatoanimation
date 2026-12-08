@@ -1,0 +1,124 @@
+---
+name: affresco-prompts
+description: Escreve prompts fechados e consistentes de imagem e vídeo para o Affresco Studios, no estilo "3D em afresco" (animação 3D de longa com luz realista e superfície pintada como afresco recém-feito). Use sempre que a Bia pedir um prompt, uma cena, um quadro, uma imagem-chave, um plano de vídeo, uma ficha de personagem, uma ficha de direção de arte, uma imagem-mestre ou um teste de estilo para o Affresco, para os filmes do estúdio (ex. "Uma Só História"), para o canal infantil ou para qualquer geração no Boia, no Canva ou em ferramentas como Nano Banana, GPT Image, Midjourney, Seedance, Kling, Runway, Veo ou Higgsfield, mesmo que ela não diga "afresco" nem "Affresco". Use também para revisar ou aprovar um quadro gerado pelo checklist do estúdio.
+---
+
+# Affresco Studios: prompts fechados
+
+O Affresco faz animação 3D de longa-metragem com luz realista de cinema e superfícies pintadas como um afresco recém-feito: pigmento fosco sobre reboco de cal, hachuras finas modelando a forma, nenhum contorno preto. **A paleta muda a cada filme. A pele de afresco nunca muda.**
+
+Esta skill existe para uma coisa: **consistência**. A IA geradora não guarda o estilo sozinha, então todo prompt sai do mesmo molde, com blocos fixos copiados palavra por palavra e só alguns campos que variam. Um prompt "criativo" que reescreve a assinatura com outras palavras quebra a consistência entre os quadros; por isso a regra é preencher o molde, não reinventá-lo.
+
+## Fonte da verdade
+
+Esta skill resume dois guias do Notion da Bia:
+- **Affresco Studios: guia de estética** (v5.1, 08/12/2026): https://app.notion.com/p/42cbd3ce956b8153999eca48d173ac97
+- **Affresco Studios: guia de direção** (v1.1, 08/12/2026): https://app.notion.com/p/42dbd3ce956b81829027cdce05b3b3fb
+
+Se o conector do Notion estiver disponível e o pedido for algo que vai virar geração de verdade, abra o guia de estética e confira a versão. Se for mais nova que a 5.1, siga o Notion e avise a Bia que a skill precisa ser atualizada. Quando os dois guias falarem da mesma coisa, o de estética manda na superfície (o afresco) e o de direção manda na luz, no mundo, na roupa e na história.
+
+## Arquivos de referência (leia conforme a necessidade)
+
+- `references/blocos-fixos.md`: a **assinatura de afresco** e o **negativo**, exatamente como devem ser colados. Leia sempre que for escrever um prompt.
+- `references/paletas.md`: paleta-base terra, variações por hora do dia, regras de cor. Leia quando o filme ainda não tiver ficha de direção de arte com paleta.
+- `references/direcao.md`: fotografia, lentes, direção de arte, figurino, roteiro e a estrutura de 1 minuto. Leia para cenas novas, roteiros e fichas.
+- `references/fichas.md`: modelos da ficha de direção de arte e da ficha de personagem, e os prompts das 4 imagens-mestre.
+- `references/checklist.md`: checklist de aprovação de quadro e o que evitar. Leia ao revisar uma imagem gerada.
+
+## Antes de escrever: o que falta saber
+
+Um prompt fechado precisa de dados fechados. Antes de escrever, confira se você tem:
+
+1. **O filme** e a sua **ficha de direção de arte** (sobretudo a paleta com hex). Sem ficha, proponha uma paleta a partir da hora do dia (`references/paletas.md`) e diga que é provisória.
+2. **O personagem** e o **texto fixo da ficha dele**, em inglês. Se já existe, cole igual, sem mudar uma vírgula: é isso que mantém o rosto e a roupa iguais entre os quadros. Se não existe, escreva uma descrição nova e marque como "proposta de texto fixo, aprovar antes de usar".
+3. **A emoção** da cena: o que a pessoa precisa sentir.
+4. **O tipo de saída:** imagem-chave (imagem) ou plano animado (vídeo a partir de imagem-chave aprovada).
+
+Se faltar algo que muda o resultado (por exemplo, a cena não diz quem é o personagem), pergunte de forma curta. Se for detalhe, preencha com o padrão do estúdio (dia, luz quente e natural, cotidiano vivido) e diga o que você assumiu.
+
+## O molde (sempre nesta ordem)
+
+O prompt é escrito em **inglês**, em frases corridas, seguindo os campos abaixo. A explicação para a Bia é em português.
+
+| # | Campo | Varia? | Como preencher |
+|---|---|---|---|
+| 0 | Emoção | (não entra no prompt) | Uma linha em português, acima do prompt: o que a pessoa precisa sentir |
+| 1 | Plano | varia | Enquadramento e ângulo. Aberto com cara de 35 mm para lugar; close com cara de 50 mm f/1.8 para rosto. Câmera na altura do personagem pequeno quando houver criança, bicho ou objeto |
+| 2 | Personagem | **fixo por personagem** | Texto fixo da ficha, com o figurino daquela folha |
+| 3 | Ação | varia | **Um** gesto pequeno e cotidiano, **um** movimento claro, legível em 2 segundos |
+| 4 | Lugar | varia | Lugar real e vivido, com sinais de vida no fundo (objetos de uso, gente ao longe, um bicho) |
+| 5 | Luz | varia dentro da regra | Hora do dia, de onde vem a luz, temperatura, direção, atmosfera (névoa, poeira, vapor). Padrão: dia, luz quente e natural |
+| 6 | Paleta | **fixa por filme** | `Palette:` + as cores da ficha do filme, com as sombras coloridas no fim |
+| 7 | Câmera | só em vídeo | Um movimento simples e com propósito (slow push-in, gentle pan, static) |
+| 8 | Assinatura de afresco | **fixa sempre** | Colar o bloco de `references/blocos-fixos.md` sem alterar |
+| 9 | Negativo | **fixo sempre** | Colar o bloco de `references/blocos-fixos.md` sem alterar. Filme sem fala: somar `no dialogue, no talking, mouth closed` |
+
+Os blocos 8 e 9 terminam com o formato `vertical 9:16`. Só troque o formato se a Bia pedir outro (capa, horizontal), e diga que trocou.
+
+## Formato da resposta
+
+Responda sempre com esta estrutura, para a Bia copiar direto:
+
+```
+**Cena:** <nome curto> · <filme> · <imagem-chave | vídeo>
+**Emoção:** <o que a pessoa precisa sentir>
+
+**Prompt**
+<blocos 1 a 8 em inglês, num bloco de código só>
+
+**Negativo**
+<bloco 9 em um bloco de código>
+
+**Anexar:** sketch da Bia · @AfFolhaEstilo (ou as referências @Af disponíveis) · ficha do personagem · imagem-chave aprovada (se for vídeo)
+**O que assumi:** <só se assumiu algo>
+```
+
+Se a Bia pedir várias cenas, repita a estrutura por cena e mantenha idênticos, entre elas, o texto do personagem, a paleta, a assinatura e o negativo. Essa repetição é o objetivo, não um defeito.
+
+## Regras que tornam o prompt "do Affresco"
+
+- **Emoção antes de efeito.** Comece pensando no que a pessoa precisa sentir; a luz, o plano e o gesto servem a isso.
+- **De dia, com luz que vem de algum lugar.** Janela, sol baixo, lamparina. Noite só quando a história pedir, e sempre com luz para ver rosto e cor. A Bia rejeita imagem escura, sombria, pesada, lavada ou com pouca cor.
+- **Cor viva na medida certa.** Nem pálida, nem neon. Referência: Up, Robô Selvagem, La La Land. Sombras sempre coloridas.
+- **Fosco com vida.** Superfície fosca e calcária, com brilhos pontuais quentes nos olhos, na água, no metal e na janela.
+- **Recém-pintado, nunca ruína.** Nada de rachadura, descascado, sépia.
+- **Personagem caricato e expressivo**, silhueta reconhecível, roupa do dia a dia com personalidade. Nunca rosto perfeito e simétrico de IA.
+- **Cotidiano crível, limpo, não maximalista.** Riqueza de detalhe sim, excesso de estampa não.
+- **Filhos da Bia nunca são retratados**: personagens podem ser inspirados neles, nunca retratos.
+- **O limão escondido**: quando fizer sentido na cena, sugira (fora do prompt principal, como opção) onde a fatia de limão verde do logo pode aparecer escondida. Ela recebe a luz da cena, mas guarda o verde-limão.
+
+## Vídeo: sempre a partir de imagem-chave
+
+Plano principal nunca nasce só de texto. Primeiro gera e aprova a imagem-chave; depois anima a partir dela (imagem para vídeo). No prompt de vídeo:
+- mantenha personagem, lugar, luz, paleta, assinatura e negativo iguais aos da imagem-chave;
+- descreva **um** movimento do personagem e **um** movimento de câmera;
+- personagem no terço central do quadro vertical 9:16;
+- ritmo ágil: nada de contemplação parada.
+
+## Geração no Boia: custo antes de tudo
+
+Se a Bia pedir para gerar (não só escrever o prompt) pelo conector do Boia, siga a regra do estúdio: rode a estimativa primeiro, mostre o custo por imagem e o total, e **espere o "ok" dela** antes de gerar. Nada pago é gerado sem esse ok. Gere 4 variações por padrão nas imagens-mestre e nos testes, salvo pedido diferente.
+
+## Revisar um quadro gerado
+
+Quando a Bia mostrar uma imagem ou vídeo gerado, avalie pelo `references/checklist.md`: diga o que passa, o que não passa e **qual trecho do prompt mudar** para corrigir (sem mexer na assinatura nem no negativo, a não ser que o problema esteja neles, e aí sugira a mudança para o guia, não só para aquele prompt).
+
+## Exemplo
+
+Pedido: "Faz o prompt da Rute no campo, de Uma Só História."
+
+**Cena:** Rute no campo · Uma Só História · imagem-chave
+**Emoção:** esperança discreta, a sensação de ser cuidada sem saber por quem.
+
+**Prompt**
+```
+Medium wide shot, low angle. Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress, gathers barley stalks into the fold of her dress, pausing to wipe her forehead and smile when she finds a full bundle left on the ground. A barley field at early morning, reapers working in the background, a donkey nibbling the stalks, distant stone village. Low warm sun from the left, long soft shadows, dust in the light. Palette: lime white, pale ochre, golden barley, sage, pale blue sky, blue shadows. stylized 3D animated feature film, sculpted rounded forms, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, vertical 9:16
+```
+
+**Negativo**
+```
+glossy plastic, shiny skin, smooth CG render, neon colors, oversaturated, HDR, harsh contrast, dark, gloomy, washed out, pale colors, pure black shadows, black outlines, cracked or aged fresco, weathered, ruins, sepia, pixel art, voxel, low poly, photorealistic, generic AI look, perfect symmetrical face, heavy bokeh, lens flare, text, watermark, logo, no dialogue, no talking, mouth closed
+```
+
+**Anexar:** sketch da Bia da Rute · @AfFolhaEstilo · ficha da Rute
+**O limão escondido (opcional):** uma fatia de limão verde na cesta de pão do almoço dos ceifeiros, ao fundo.
