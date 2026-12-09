@@ -116,6 +116,8 @@ O filme é gerado **por elementos**, não quadro a quadro: personagens, cenário
 - personagem no terço central do quadro vertical 9:16;
 - ritmo ágil: planos calmos, mas sempre com um gesto acontecendo.
 
+Para escolher o movimento de câmera pela emoção da cena, use a skill `direcao-de-fotografia` (tabela emoção → câmera e biblioteca de movimentos em inglês). Para a música e o som do plano, use `trilha-sonora`.
+
 ## Geração no Boia: custo antes de tudo
 
 Se a Bia pedir para gerar (não só escrever o prompt) pelo conector do Boia, siga a regra do estúdio: rode a estimativa primeiro, mostre o custo por imagem e o total, e **espere o "ok" dela** antes de gerar. Nada pago é gerado sem esse ok. Gere 4 variações por padrão nas imagens-mestre e nos testes, salvo pedido diferente.
