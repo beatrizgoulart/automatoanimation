@@ -81,7 +81,7 @@ Os preços mudam: rode sempre `estimate` no Boia e mostre o valor à Bia antes d
 [0–2s] <gesto 1>. [2–5s] <gesto 2>.
 Camera: <um movimento>, <uma lente>.
 No dialogue. Ambient sound only: <sons do lugar>.
-<assinatura de afresco, trocando "vertical 9:16" se preciso>
+<assinatura de afresco, trocando "horizontal 16:9" se a peça pedir outro formato>
 Avoid: <negativo fixo>, no dialogue, no talking, mouth closed
 ```
 

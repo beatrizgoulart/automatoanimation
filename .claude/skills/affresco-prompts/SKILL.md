@@ -60,7 +60,7 @@ O prompt é escrito em **inglês**, em frases corridas, seguindo os campos abaix
 | 9 | Assinatura de afresco | **fixa sempre** | Colar o bloco de `references/blocos-fixos.md` sem alterar |
 | 10 | Avoid | **fixo sempre** | `Avoid:` + o negativo de `references/blocos-fixos.md`, sem alterar. Nenhuma ferramenta do Boia tem campo negativo. Filme sem fala: `No dialogue, no talking, mouth closed.` antes do `Avoid:` |
 
-A assinatura termina com o formato `vertical 9:16`. Só troque o formato se a peça pedir outro (ficha de personagem, capa, horizontal), e diga que trocou.
+A assinatura termina com o formato `horizontal 16:9`, o padrão do estúdio desde 09/12 (filme deitado, como cinema). Só troque se a peça pedir outro (vertical 9:16 para uma peça só de Reels, 4:5 para o feed, 2:3 para capa), e diga que trocou.
 
 ## Formato da resposta
 
@@ -114,7 +114,7 @@ Como isso entra no prompt:
 O filme é gerado **por elementos**, não quadro a quadro: personagens, cenários e objetos aprovados viram @ no Boia, e o vídeo sai em blocos de 10–15 s no Seedance 2.5, escritos juntos (em lote) para manter a continuidade. Planos-chave que precisam de composição exata (capa, plano final) partem de uma imagem-chave aprovada. Vídeo nunca nasce só de texto. Detalhes e modelo em `references/pipeline.md`. Em todo bloco:
 - mantenha personagem, lugar, luz, paleta, assinatura e `Avoid:` iguais aos dos elementos;
 - um gesto claro por trecho da linha do tempo e **um** movimento de câmera por plano;
-- personagem no terço central do quadro vertical 9:16;
+- quadro horizontal 16:9, com o rosto e a ação no terço central (centro protegido para o recorte 9:16 dos Reels);
 - ritmo ágil: planos calmos, mas sempre com um gesto acontecendo.
 
 Para escolher o movimento de câmera pela emoção da cena, use a skill `direcao-de-fotografia` (tabela emoção → câmera e biblioteca de movimentos em inglês). Para a música e o som do plano, use `trilha-sonora`.
@@ -136,7 +136,7 @@ Pedido: "Faz o prompt da Rute no campo, de Uma Só História."
 
 **Prompt**
 ```
-Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress, gathers barley stalks into the fold of her dress, pausing to wipe her forehead and smile when she finds a full bundle left on the ground. A barley field at early morning, reapers working in the background, a donkey nibbling the stalks, distant stone village. Medium wide shot, low angle, 35mm lens. Low warm sun from the left, long soft shadows, dust in the light. Palette: lime white, pale ochre, golden barley, sage, pale blue sky, blue shadows. Mood: quiet gratitude, a small surprise of kindness. stylized 3D animated feature film, sculpted forms following the character's own shape language, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, vertical 9:16. No dialogue, no talking, mouth closed.
+Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress, gathers barley stalks into the fold of her dress, pausing to wipe her forehead and smile when she finds a full bundle left on the ground. A barley field at early morning, reapers working in the background, a donkey nibbling the stalks, distant stone village. Medium wide shot, low angle, 35mm lens. Low warm sun from the left, long soft shadows, dust in the light. Palette: lime white, pale ochre, golden barley, sage, pale blue sky, blue shadows. Mood: quiet gratitude, a small surprise of kindness. stylized 3D animated feature film, sculpted forms following the character's own shape language, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, horizontal 16:9. No dialogue, no talking, mouth closed.
 Avoid: glossy plastic, shiny skin, smooth CG render, neon colors, oversaturated, HDR, harsh contrast, dark, gloomy, washed out, pale colors, pure black shadows, black outlines, cracked or aged fresco, weathered, ruins, sepia, pixel art, voxel, low poly, photorealistic, generic AI look, perfect symmetrical face, heavy bokeh, lens flare, text, watermark, logo
 ```
 

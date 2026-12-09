@@ -18,7 +18,7 @@ Fonte: guia de direção v1.1 (feito a partir da enquete de estilo da Bia: 57 fi
 - **Closes com cara de 50 mm bem aberta (f/1.8 a f/1.2)**, fundo desfocado, rosto bem iluminado. Alternar com os abertos.
 - Câmera na altura do personagem pequeno (brinquedo, passarinho, criança).
 - Moldura dentro da moldura (porta, janela, espelho) funciona, desde que não escureça a cena.
-- Vertical 9:16: personagem no terço central.
+- **Horizontal 16:9 é o padrão** (decisão de 09/12): composição de cinema, com espaço para o lugar e para a luz. Proteja o centro: o rosto e a ação principal ficam no terço central, para que o recorte vertical 9:16 dos Reels não corte o que importa.
 
 Em inglês, no prompt: `wide shot, 35mm look`, `close-up, 50mm lens look at f/1.8, soft background`, `camera at child's eye level`, `framed through a doorway`.
 

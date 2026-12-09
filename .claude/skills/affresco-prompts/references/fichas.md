@@ -81,7 +81,7 @@ Still life, three-quarter view from slightly above. A single green Brazilian lim
 
 ## Elementos de estilo novos (09/12/2026)
 
-Nascem das referências de luz, pincelada, lápis e personagem (`referencias-visuais.md`). As imagens dos outros artistas **não** são anexadas: anexe só os @Af já aprovados. Gerar no Nano Banana Pro, 9:16, 2K, 4 variações; aprovar pelo checklist; a escolhida vira o elemento. Somar a assinatura e, no fim, `Avoid:` com o negativo. **Só gerar depois da estimativa e do ok da Bia.**
+Nascem das referências de luz, pincelada, lápis e personagem (`referencias-visuais.md`). As imagens dos outros artistas **não** são anexadas: anexe só os @Af já aprovados. Gerar no Nano Banana Pro, 16:9, 2K, 4 variações; aprovar pelo checklist; a escolhida vira o elemento. Somar a assinatura e, no fim, `Avoid:` com o negativo. **Só gerar depois da estimativa e do ok da Bia.**
 
 **@AfLuzJanela** (anexar @AfSuperficie e @AfManha)
 ```
