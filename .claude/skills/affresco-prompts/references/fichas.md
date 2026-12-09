@@ -79,6 +79,26 @@ Wide shot, no people. The sunlit corner of a lime-washed wall with a small arche
 Still life, three-quarter view from slightly above. A single green Brazilian lime with one leaf on its short stem resting on an old wooden kitchen table, beside a round slice of lime showing its juicy pale-green segments like a wheel, and a simple glazed ceramic plate. Lime-white wall behind. Soft morning sunlight from a window on the left, a gentle green bounce of light from the lime onto the wood, long soft shadows. Palette: lime white, cream stone, fresh lime green as the only strong accent, warm sienna wood, sage leaves, blue-grey shadows. Fine hatching modeling the round peel, visible pigment grain on every surface.
 ```
 
+## Elementos de estilo novos (09/12/2026)
+
+Nascem das referências de luz, pincelada, lápis e personagem (`referencias-visuais.md`). As imagens dos outros artistas **não** são anexadas: anexe só os @Af já aprovados. Gerar no Nano Banana Pro, 9:16, 2K, 4 variações; aprovar pelo checklist; a escolhida vira o elemento. Somar a assinatura e, no fim, `Avoid:` com o negativo. **Só gerar depois da estimativa e do ok da Bia.**
+
+**@AfLuzJanela** (anexar @AfSuperficie e @AfManha)
+```
+Wide shot, 35mm lens look, no people. A simple lived-in bedroom in late morning: a wooden desk and a chair with a woven straw seat beside a tall window, a bed with a white linen cover, a few books on a shelf, a potted plant near the glass, and a small wooden toy boat on the floor. Warm sunlight streams through the window and paints a bright warm rectangle across the wooden floorboards and up the lime-washed wall, crossed by the long soft shadows of the window frame, the chair legs and the plant leaves; the toy boat sits inside the patch of light; the rest of the room rests in soft warm half-light, with light dust floating in the sunbeam. Warm golden light, cool blue-violet luminous shadows in the white linen, never dark. Palette: lime white, cream stone, warm honey wood, pale ochre, sage leaves, one fresh lime-green accent on the toy boat's sail, blue-violet shadows. Mood: quiet, warm, a little magical.
+```
+
+**@AfLapis** (anexar @AfPele e @AfTextura)
+```
+Close-up portrait, eye level, 50mm lens look at f/1.8. A man in his fifties with a round face, a big soft nose, bushy eyebrows and a short curly grey beard, wearing a faded blue work shirt, looking slightly up and to the side with a curious, kind expression. Appealing caricatured proportions, simple readable shapes. Plain warm cream plaster background. Soft morning window light from the left, warm bounce light on the shadow side. Skin and hair rendered with soft colored-pencil grain and loose directional hatching that follows the form, visible paper and plaster tooth, rosy nose and cheeks built from textured strokes, beard and hair made of strokes that follow each curl. Palette: lime white, warm sienna skin, rosy terracotta, a faded cobalt-blue shirt as the one accent, pale blue-grey shadows. Mood: curious, warm, gentle.
+```
+
+**@AfRosto** = a imagem-mestre 1 (rosto em close), agora com o acabamento dessas referências. Use o prompt da imagem-mestre 1 com o sketch do rosto da Bia e acrescente, antes da paleta:
+```
+Appealing caricatured proportions taken from the sketch: large expressive eyes that carry the emotion, eyebrows acting, a small rounded nose, rosy nose and cheeks built from soft textured colored-pencil strokes, hair drawn with strokes that follow its direction.
+```
+O `@AfRosto` ocupa o lugar do `@AfPersonagem` que saiu: é a referência de como um rosto do Affresco atua e de que é feito.
+
 ## Pós-produção (igual em todo filme)
 
 - A mesma camada fina de textura de reboco por cima de todo vídeo.

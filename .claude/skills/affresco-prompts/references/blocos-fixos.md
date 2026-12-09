@@ -35,6 +35,7 @@ Sempre começam com `@Af`:
 - **Ordem de peso do acabamento** (referências de proximidade, não modelos a copiar; o estilo do Affresco está sendo criado): (1) Robô Selvagem; (2) logo em seguida INK "Croissant Heist" e Project 2nd ("StashHat", "golden hour"); (3) apoio: Gato de Botas 2 e Arcane; (4) superfície: afrescos. A Project 2nd é 2D: vale para luz, cor, pincelada e pele, não para o volume.
 - `@AfFormaLuz` = 3 imagens do Robô Selvagem + 1 do Croissant Heist + 1 da Project 2nd. `@AfPele` inclui 1 rosto da Project 2nd (sardas, bochechas vivas). Arcane fica numa pasta de apoio, fora dos elementos, e só entra quando a cena pedir.
 - Elementos de cada filme: prefixo curto do filme (`@UshRute`, `@UshFio` em Uma Só História). Veja `pipeline.md`.
+- Novos, a gerar (prompts em `fichas.md`): `@AfLuzJanela` (mancha de sol, luz quente e sombra fria), `@AfLapis` (grão de lápis e hachura na pele e no cabelo) e `@AfRosto` (rosto caricato e expressivo, no lugar do `@AfPersonagem`). As imagens de outros artistas que os inspiraram ficam em pastas "só consulta" e nunca são anexadas.
 - Depois de aprovadas: `@AfRosto`, `@AfMaos`, `@AfParede`, `@AfLimao` e `@AfFolhaEstilo` (as quatro juntas)
 
 Anexe sempre: o sketch da Bia (para personagens), a folha de estilo Affresco e a ficha do personagem.

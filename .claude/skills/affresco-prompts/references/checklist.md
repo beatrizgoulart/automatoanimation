@@ -13,6 +13,9 @@ Fonte: guia de estética v6 (seção 8) + guia de direção v1.1 (seção 6). Ao
 - [ ] Dá para entender em 2 segundos, sem som?
 - [ ] Funciona parado, como uma pintura?
 - [ ] Tem leveza, graça ou ternura?
+- [ ] Em interior de dia, a luz desenha uma forma em cena (mancha de sol no chão ou na parede) e o personagem está nela ou perto dela?
+- [ ] Luz quente e sombra fria: as sombras do tecido e da parede puxam para o azul e o lilás, sem escurecer?
+- [ ] A pele e o cabelo mostram textura de lápis e hachura, sem degradê liso?
 
 ## Direção
 
@@ -44,6 +47,8 @@ Fonte: guia de estética v6 (seção 8) + guia de direção v1.1 (seção 6). Ao
 | Imagem escura ou sem vida | Campo Luz: dar fonte e direção claras, de dia; tirar "moody", "dramatic" |
 | Cor pálida | Campo Paleta: nomear o acento forte; conferir negativo com "washed out, pale colors" |
 | Rosto genérico de IA | Campo Personagem: traço caricato e assimetria; anexar sketch da Bia |
+| Luz chapada, sem forma | Campo Luz: usar o bloco "luz de janela" de `referencias-visuais.md`; anexar @AfLuzJanela |
+| Pele lisa demais, sem traço | Campo Personagem: somar a linha de lápis de cor de `referencias-visuais.md`; anexar @AfLapis |
 | Cena confusa | Campo Ação: um gesto só; tirar ações extras do fundo |
 | Personagem diferente entre quadros | Texto fixo da ficha mudou: voltar ao texto aprovado palavra por palavra |
 
@@ -55,7 +60,7 @@ O que olhar em cada quadro, página por página do moodboard "Estética 3D em Af
 3. **Forma e luz (Robô Selvagem em primeiro lugar; logo depois INK "Croissant Heist" e Project 2nd; Gato de Botas 2 e Arcane só de apoio):** pinceladas que substituem o detalhe fotográfico, luz cinematográfica realista, modelagem 3D esculpida.
 4. **Pele e rosto:** pinceladas visíveis que constroem volume, olhos que carregam expressão, transições suaves, nada de plástico.
 5. **Paleta e luz da manhã:** luz dourada que revela a textura, sombras quentes e leves.
-6. **Personagem pintado (O Quadro):** personagens que parecem feitos de tinta, entre pintura e realidade.
+6. **Luz de janela, pincelada, lápis e personagem caricato (referências de 09/12, no lugar de O Quadro):** o sol desenhando formas no chão e na parede, luz quente com sombra fria, pincelada curta de guache, grão de lápis de cor na pele, olhar que atua. Detalhes em `referencias-visuais.md`.
 7. **O que evitar:** contraste duro, afresco rachado, CG brilhante sem textura, neon.
 
 A frase-chave do acabamento: **pinceladas que substituem o detalhe fotográfico.** Se um quadro tem poros, fios de cabelo ou fibras de tecido desenhados um a um, ele está fotográfico demais; o detalhe deve vir da pincelada.

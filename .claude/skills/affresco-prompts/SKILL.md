@@ -1,6 +1,6 @@
 ---
 name: affresco-prompts
-description: Escreve prompts fechados e consistentes de imagem e vídeo para o Affresco Studios, no estilo "3D em afresco" (animação 3D de longa com luz realista e superfície pintada como afresco recém-feito). Use sempre que a Bia pedir um prompt, uma cena, um quadro, uma imagem-chave, um plano de vídeo, uma ficha de personagem, uma ficha de direção de arte, uma imagem-mestre ou um teste de estilo para o Affresco, para os filmes do estúdio (ex. "Uma Só História"), para o canal infantil ou para qualquer geração no Boia, no Canva ou em ferramentas como Nano Banana, GPT Image, Midjourney, Seedance, Kling, Runway, Veo ou Higgsfield, mesmo que ela não diga "afresco" nem "Affresco". Use também para revisar ou aprovar um quadro gerado pelo checklist do estúdio, e para levar um filme pelo pipeline de produção: revisar o roteiro como diretor, decupar em blocos, listar os elementos (personagens, cenários, objetos) e escrever os prompts de vídeo em lote.
+description: 'Escreve prompts fechados e consistentes de imagem e vídeo para o Affresco Studios, no estilo "3D em afresco" (animação 3D de longa com luz realista e superfície pintada como afresco recém-feito). Use sempre que a Bia pedir um prompt, uma cena, um quadro, uma imagem-chave, um plano de vídeo, uma ficha de personagem, uma ficha de direção de arte, uma imagem-mestre ou um teste de estilo para o Affresco, para os filmes do estúdio (ex. "Uma Só História"), para o canal infantil ou para qualquer geração no Boia, no Canva ou em ferramentas como Nano Banana, GPT Image, Midjourney, Seedance, Kling, Runway, Veo ou Higgsfield, mesmo que ela não diga "afresco" nem "Affresco". Use também para revisar ou aprovar um quadro gerado pelo checklist do estúdio, e para levar um filme pelo pipeline de produção: revisar o roteiro como diretor, decupar em blocos, listar os elementos (personagens, cenários, objetos) e escrever os prompts de vídeo em lote.'
 ---
 
 # Affresco Studios: prompts fechados
@@ -27,6 +27,7 @@ Se o conector do Notion estiver disponível e o pedido for algo que vai virar ge
 - `references/direcao.md`: fotografia, lentes, direção de arte, figurino, roteiro e a estrutura de 1 minuto. Leia para cenas novas, roteiros e fichas.
 - `references/fichas.md`: modelos da ficha de direção de arte e da ficha de personagem, e os prompts das 4 imagens-mestre.
 - `references/pipeline.md`: as 8 etapas de um filme (roteiro de direção → blocos → elementos → personagens → cenários → vídeo em lote → pós), os nomes dos @, o prompt de vídeo em lote, o prompt de ajuste com etiquetas e a técnica da ponte. Leia sempre que a Bia trouxer um roteiro, pedir a lista de elementos ou os prompts de um filme inteiro.
+- `references/referencias-visuais.md`: o que as referências de **luz de janela, pincelada, lápis de cor e personagem caricato** ensinam, o vocabulário em inglês para os campos Luz e Personagem, o bloco pronto de luz de janela e a regra de nunca anexar obra de outro artista nem citar artista vivo no prompt. Leia em toda cena de interior de dia, em todo close de rosto e ao revisar pele e luz.
 - `references/checklist.md`: checklist de aprovação de quadro e o que evitar. Leia ao revisar uma imagem gerada.
 - `references/ferramentas.md`: como encaixar o prompt em **Nano Banana Pro, GPT Image 2, Seedream 5.0 e Seedance 2.5** (ordem, tamanho, referências, onde vai o negativo, custo e modelo barato de teste). Leia sempre que souber em qual ferramenta a Bia vai gerar; se ela não disser, pergunte ou use a tabela "Qual escolher".
 
@@ -52,7 +53,7 @@ O prompt é escrito em **inglês**, em frases corridas, seguindo os campos abaix
 | 2 | Ação | varia | **Um** gesto pequeno e cotidiano, **um** movimento claro, legível em 2 segundos |
 | 3 | Lugar | varia | Lugar real e vivido, com sinais de vida no fundo (objetos de uso, gente ao longe, um bicho) |
 | 4 | Plano e lente | varia | Enquadramento, ângulo e lente: `35mm lens` nos abertos; `50mm lens, f/1.8` nos closes. Câmera na altura do personagem pequeno quando houver criança, bicho ou objeto |
-| 5 | Luz | varia dentro da regra | Hora do dia, de onde vem a luz, temperatura, direção, atmosfera (névoa, poeira, vapor). Padrão: dia, luz quente e natural |
+| 5 | Luz | varia dentro da regra | Hora do dia, de onde vem a luz, temperatura, direção, atmosfera (névoa, poeira, vapor). Padrão: dia, luz quente e natural. Interior de dia: a luz desenha uma forma em cena, com sombra fria (bloco "luz de janela" em `references/referencias-visuais.md`) |
 | 6 | Paleta | **fixa por filme** | `Palette:` + as cores da ficha do filme, com as sombras coloridas no fim |
 | 7 | Emoção no prompt | varia | `Mood:` + duas ou três palavras em inglês |
 | 8 | Câmera | só em vídeo | Um movimento simples e com propósito (slow push-in, gentle pan, static) |
