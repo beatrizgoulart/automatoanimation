@@ -43,6 +43,6 @@ Sempre começam com `@Af`:
   - `@AfLuzJanela` (local): retângulos de sol na parede e no chão. Escolhidas só imagens **sem reflexo de prisma**.
 - O `@AfLapis` **saiu** (09/12): o acabamento final é afresco, não lápis de cor. O grão de lápis virou só um detalhe dentro da pele mista (ver `referencias-visuais.md`).
 - As imagens de outros artistas que inspiraram esses elementos ficam em pastas "só consulta" e nunca são anexadas.
-- Ainda a fazer: `@AfFolhaEstilo` (os elementos aprovados juntos numa folha só).
+- `@AfFolhaEstilo` (09/12/2026): os elementos aprovados numa folha só, 16:9, montada a partir das imagens aprovadas (sem gerar). Pasta `01 Folha de estilo`. Anexe em toda geração como referência de acabamento, pele, luz e paleta.
 
 Anexe sempre: o sketch da Bia (para personagens), a folha de estilo Affresco e a ficha do personagem.
