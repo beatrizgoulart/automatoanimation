@@ -15,7 +15,9 @@ Fonte: guia de estética v6 (seção 8) + guia de direção v1.1 (seção 6). Ao
 - [ ] Tem leveza, graça ou ternura?
 - [ ] Em interior de dia, a luz desenha uma forma em cena (mancha de sol no chão ou na parede) e o personagem está nela ou perto dela?
 - [ ] Luz quente e sombra fria: as sombras do tecido e da parede puxam para o azul e o lilás, sem escurecer?
-- [ ] A pele e o cabelo mostram textura de lápis e hachura, sem degradê liso?
+- [ ] A pele é de afresco (pincelada visível, toques de guache na luz), sem degradê liso e sem cara de desenho de lápis?
+- [ ] O personagem manteve a forma do sketch (retas contra curvas, queixo, sobrancelha, sorriso), sem ser arredondado nem virar "rosto genérico de IA"?
+- [ ] Mãos com linguagem quadrada e planos simples, não anatomia realista?
 
 ## Direção
 
@@ -43,12 +45,14 @@ Fonte: guia de estética v6 (seção 8) + guia de direção v1.1 (seção 6). Ao
 
 | Sintoma | Mexer em |
 |---|---|
-| Pele de plástico / CG liso | Reforçar anexos @AfPele/@AfRosto; conferir se a assinatura foi colada inteira |
+| Pele de plástico / CG liso | Reforçar anexos @AfPele/@AfRosto; gerar no GPT Image 2; conferir se a assinatura foi colada inteira |
 | Imagem escura ou sem vida | Campo Luz: dar fonte e direção claras, de dia; tirar "moody", "dramatic" |
 | Cor pálida | Campo Paleta: nomear o acento forte; conferir negativo com "washed out, pale colors" |
 | Rosto genérico de IA | Campo Personagem: traço caricato e assimetria; anexar sketch da Bia |
 | Luz chapada, sem forma | Campo Luz: usar o bloco "luz de janela" de `referencias-visuais.md`; anexar @AfLuzJanela |
-| Pele lisa demais, sem traço | Campo Personagem: somar a linha de lápis de cor de `referencias-visuais.md`; anexar @AfLapis |
+| Pele lisa demais, sem traço | Campo Personagem: somar a linha da pele mista de `referencias-visuais.md`; anexar @AfRosto; gerar no GPT Image 2 |
+| Personagem arredondado, sem personalidade | Nomear cada traço do sketch; "do not round or average them"; negativo "generic AI animation face, round chin"; GPT Image 2 |
+| Luz quente ou fria demais | Campo Luz: "balanced color: gently warm in the light, cool pale blue-grey in the shadows, neither yellow nor grey overall" |
 | Cena confusa | Campo Ação: um gesto só; tirar ações extras do fundo |
 | Personagem diferente entre quadros | Texto fixo da ficha mudou: voltar ao texto aprovado palavra por palavra |
 

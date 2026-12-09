@@ -22,7 +22,8 @@ Quando montar uma ficha nova, entregue também a **linha `Palette:` pronta**, pa
 - **Fundo cinza liso**, não reboco: a textura do fundo não pode grudar no personagem.
 - Uma folha por figurino (figurino novo = elemento novo).
 - **Texto fixo de descrição em inglês**, sempre o mesmo, colado em todo prompt.
-- **Anexos:** sketch da Bia como `image 1`; @AfPele e @AfFormaLuz só para superfície e luz. Modelo: Nano Banana Pro, 16:9.
+- **Anexos:** sketch da Bia como `image 1` (em grafite, não em vermelho); @AfRosto e @AfPele só para pele e luz. Modelo: **GPT Image 2 alta**, 16:9 (o mais fiel ao sketch no teste de 09/12).
+- **Nomeie cada traço do sketch** no texto (queixo, sobrancelha, sorriso, nariz) e não deixe a IA arredondar: veja "Linguagem de forma" em `referencias-visuais.md`.
 
 Modelo do texto fixo (1 a 2 frases, nesta ordem): nome, idade/tipo, linguagem de forma do corpo e do rosto (redonda, quadrada, angular), pele, cabelo, figurino com tecido e cor da paleta.
 
@@ -81,23 +82,27 @@ Still life, three-quarter view from slightly above. A single green Brazilian lim
 
 ## Elementos de estilo novos (09/12/2026)
 
-Nascem das referências de luz, pincelada, lápis e personagem (`referencias-visuais.md`). As imagens dos outros artistas **não** são anexadas: anexe só os @Af já aprovados. Gerar no Nano Banana Pro, 16:9, 2K, 4 variações; aprovar pelo checklist; a escolhida vira o elemento. Somar a assinatura e, no fim, `Avoid:` com o negativo. **Só gerar depois da estimativa e do ok da Bia.**
+Nascem das referências de luz, pincelada, lápis e personagem (`referencias-visuais.md`). As imagens dos outros artistas **não** são anexadas: anexe só os @Af já aprovados. Cenários e objetos: Seedream 5.0 Flash serviu bem. Personagem: GPT Image 2 alta. 16:9, 2K; aprovar pelo checklist; a escolhida vira o elemento. Somar a assinatura e, no fim, `Avoid:` com o negativo. **Só gerar depois da estimativa e do ok da Bia.**
 
 **@AfLuzJanela** (anexar @AfSuperficie e @AfManha)
 ```
 Wide shot, 35mm lens look, no people. A simple lived-in bedroom in late morning: a wooden desk and a chair with a woven straw seat beside a tall window, a bed with a white linen cover, a few books on a shelf, a potted plant near the glass, and a small wooden toy boat on the floor. Warm sunlight streams through the window and paints a bright warm rectangle across the wooden floorboards and up the lime-washed wall, crossed by the long soft shadows of the window frame, the chair legs and the plant leaves; the toy boat sits inside the patch of light; the rest of the room rests in soft warm half-light, with light dust floating in the sunbeam. Warm golden light, cool blue-violet luminous shadows in the white linen, never dark. Palette: lime white, cream stone, warm honey wood, pale ochre, sage leaves, one fresh lime-green accent on the toy boat's sail, blue-violet shadows. Mood: quiet, warm, a little magical.
 ```
 
-**@AfLapis** (anexar @AfPele e @AfTextura)
+**@AfRosto** (aprovado em 09/12/2026). Modelo: **GPT Image 2, qualidade alta**, 16:9 2K. Anexo: só o sketch da Bia (em grafite, não em vermelho) como referência. Prompt aprovado:
 ```
-Close-up portrait, eye level, 50mm lens look at f/1.8. A man in his fifties with a round face, a big soft nose, bushy eyebrows and a short curly grey beard, wearing a faded blue work shirt, looking slightly up and to the side with a curious, kind expression. Appealing caricatured proportions, simple readable shapes. Plain warm cream plaster background. Soft morning window light from the left, warm bounce light on the shadow side. Skin and hair rendered with soft colored-pencil grain and loose directional hatching that follows the form, visible paper and plaster tooth, rosy nose and cheeks built from textured strokes, beard and hair made of strokes that follow each curl. Palette: lime white, warm sienna skin, rosy terracotta, a faded cobalt-blue shirt as the one accent, pale blue-grey shadows. Mood: curious, warm, gentle.
+Close-up portrait, eye level, 50mm, face in the central third of a horizontal frame. A stylized 3D animated character built exactly from the attached pencil sketch; keep its proportions and its personality, do not round or average them. Strong graphic shape language mixing straight lines and curves: the face is an inverted triangle with straight, angular jaw lines meeting in a sharp pointed V chin; a slightly flat top to the head; very large round eyes set wide apart, looking up and to the side, with long lashes; one thick, blocky, straight eyebrow lifted high; a tiny hooked button nose; a wide, lopsided open smile pulled up to one side; small round ears; a long thin neck. Chin-length chestnut-brown bob made of chunky straight-edged locks with a side part, one lock falling across her forehead. Cream crew-neck t-shirt under an open sage cardigan with simple flat planes. Caricatured, asymmetrical, full of personality, acting through the eyebrow and the smile. The sketch is only the underdrawing: no lines in the final image. Soft out-of-focus lime-white plaster wall behind. Soft morning window light from the left, warm bounce on the shadow side. Skin painted like a fresh fresco: matte pigment in lime plaster, visible directional brush hatching across the cheeks and forehead, light built with small opaque gouache dabs, hatched rosy blush. Palette: lime white, pale ochre, warm sienna, chestnut, sage, pale blue-grey shadows. Mood: curious, delighted. Style references: @AfPele @AfSuperficie. Stylized 3D animated feature film, realistic cinematic lighting, every surface hand-painted like fresh buon fresco, soft broken edges, no outlines, lifted shadows, horizontal 16:9. Avoid: generic AI animation face, rounded soft generic features, round chin, symmetrical face, small eyes, smooth digital skin shading, glossy plastic, oversaturated, pure black shadows, outlines, sketch lines, cracked aged fresco, photorealistic, flat 2D illustration, text.
+```
+O `@AfRosto` ocupa o lugar do `@AfPersonagem` que saiu: é a referência de como um rosto do Affresco é construído (forma geométrica e pele mista), não a identidade de um personagem.
+
+**@AfMaos** (aprovado em 09/12/2026). GPT Image 2 alta, anexo: a imagem do `@AfRosto` (para manter a pele e a roupa). Prompt aprovado:
+```
+Close-up of the hands of the same character as in the attached image, same skin painting and same sage cardigan. Her two hands grip the edge of a cream linen cloth on a wooden table, one hand pulling it, the other pressing down. Stylized cartoon hands with graphic shape language: squarish blocky palms, thick straight fingers with squared tips, clear angular knuckles, simplified planes rather than realistic anatomy, four fingers and a thumb each. The sage cardigan sleeves come down to the wrists, cream t-shirt cuff barely visible. Morning window light from the left drawing soft window shapes on the table and the lime-white plaster wall behind, balanced color: gently warm in the light, cool pale blue-grey in the shadows. Skin painted like a fresh fresco: matte pigment in lime plaster, visible directional brush hatching across the back of the hands, light built with small opaque gouache dabs. Cloth folds painted with broad hatching strokes. Palette: lime white, pale ochre, warm sienna, sage, cream, pale blue-grey shadows. Style references: @AfPele @AfSuperficie. Stylized 3D animated feature film, realistic cinematic lighting, every surface hand-painted like fresh buon fresco, soft broken edges, no outlines, lifted shadows, horizontal 16:9. Avoid: realistic rounded hands, detailed realistic anatomy, veins, long thin fingers, extra fingers, deformed hands, robe or tunic, smooth digital skin, glossy plastic, oversaturated, pure black shadows, outlines, cracked aged fresco, photorealistic, text.
 ```
 
-**@AfRosto** = a imagem-mestre 1 (rosto em close), agora com o acabamento dessas referências. Use o prompt da imagem-mestre 1 com o sketch do rosto da Bia e acrescente, antes da paleta:
-```
-Appealing caricatured proportions taken from the sketch: large expressive eyes that carry the emotion, eyebrows acting, a small rounded nose, rosy nose and cheeks built from soft textured colored-pencil strokes, hair drawn with strokes that follow its direction.
-```
-O `@AfRosto` ocupa o lugar do `@AfPersonagem` que saiu: é a referência de como um rosto do Affresco atua e de que é feito.
+O `@AfLapis` foi cancelado: o acabamento final é afresco; o lápis virou um detalhe da pele mista.
+
+**Teste comparativo do rosto (09/12/2026), mesmo prompt e mesmo sketch:** GPT Image 2 venceu na fidelidade ao sketch e na pele de afresco (luz puxou para o quente); Seedream 5.0 Pro acertou a forma geométrica do cabelo, mas a pele saiu 3D lisa e a luz fria; Nano Banana Pro amoleceu a expressão. Seedream 5.0 Flash serve para cenário e objeto, não para personagem.
 
 ## Pós-produção (igual em todo filme)
 

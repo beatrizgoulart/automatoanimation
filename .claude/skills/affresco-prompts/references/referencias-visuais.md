@@ -1,11 +1,11 @@
-# Referências de luz, pincelada, lápis e personagem
+# Referências de luz, pincelada, pele e personagem
 
 Fonte: 10 imagens escolhidas pela Bia em 09/12/2026. Ficam no Boia, projeto "Estilo Afresco", em `02 Referências de estilo`, nas pastas **Luz de janela (só consulta)**, **Pincelada e lápis de cor (só consulta)** e **Personagem caricato (só consulta)**. A seção do guia de estética no Notion tem o mesmo nome.
 
 ## Regra de uso (importante)
 
 - Estas imagens são **de outros artistas**. Elas **ensinam**, mas **nunca entram como anexo** numa geração do Affresco, porque a IA tende a copiar o quadro, e isso é risco de direito autoral em filme de cliente.
-- Delas saem dois produtos nossos: (1) o **vocabulário em inglês** abaixo, usado nos campos Luz, Lugar e Personagem do molde; (2) três **elementos próprios**, gerados no estilo afresco e aprovados pela Bia: `@AfLuzJanela`, `@AfLapis` e `@AfRosto`. Esses, sim, são anexados.
+- Delas saem dois produtos nossos: (1) o **vocabulário em inglês** abaixo, usado nos campos Luz, Lugar e Personagem do molde; (2) **elementos próprios**, gerados no estilo afresco e aprovados pela Bia: `@AfLuzJanela`, `@AfRosto` e `@AfMaos` (o `@AfLapis` foi cancelado). Esses, sim, são anexados.
 - **Nunca escreva o nome de um artista vivo no prompt.** Descreva o efeito. Os nomes ficam no Notion, para estudo.
 
 ## 1. Luz de janela (o sol desenha uma forma)
@@ -45,15 +45,16 @@ No prompt: `light built from short visible opaque gouache dabs`, `matte gouache 
 
 Cuidado: o empaste grosso de óleo (tinta em relevo) **não** é afresco. Pegue a luz, não o relevo.
 
-## 3. Lápis de cor (hachura)
+## 3. Pele mista: afresco, guache e um toque de lápis
 
-O que as imagens ensinam:
-- **Grão do papel e hachura de lápis de cor** na pele e no cabelo. É a hachura do afresco, só que mais solta e mais viva.
-- Bochecha e nariz **corados com textura**, não com degradê liso.
-- Cabelo feito de traços que seguem a direção do fio.
-- Borda macia e quebrada, sem contorno preto.
+O acabamento final é **afresco**, nunca desenho de lápis de cor. Das referências de lápis fica só um detalhe, dentro de uma pele em três camadas (decisão da Bia, 09/12/2026):
+1. **Base de afresco:** pigmento fosco absorvido pela cal, pincelada direcional visível.
+2. **Guache na luz:** toques pequenos e opacos de guache constroem a luz.
+3. **Grão de lápis só na transição** de luz para sombra (bochecha, nariz, pescoço) e no corado das bochechas, feito de hachura.
 
-No prompt (campo Personagem, depois do texto da ficha): `skin and hair rendered with soft colored-pencil grain and loose directional hatching, visible paper tooth, rosy cheeks and nose built from textured strokes`.
+No prompt (campo Personagem): `skin painted like a fresh fresco: matte pigment in lime plaster, visible directional brush hatching across the cheeks and forehead, light built with small opaque gouache dabs, a soft colored-pencil grain only where light turns to shadow, hatched rosy blush`.
+
+No negativo, quando o modelo puxar para desenho: `colored-pencil drawing look, sketch lines, flat 2D illustration`.
 
 Essa linha **completa** a assinatura, não a substitui. A assinatura continua inteira no fim.
 
@@ -70,12 +71,21 @@ No prompt: `appealing caricatured proportions`, `expressive eyes that carry the 
 
 Isso conversa com a regra "Forma livre, pele fixa": a **forma** vem do sketch da Bia; estas referências mostram o **acabamento** do rosto.
 
+### Linguagem de forma: geométrica, sem arredondar (09/12/2026)
+
+O primeiro teste mostrou o maior risco: a IA **arredonda tudo e faz a média do rosto**, e o personagem vira "animação automática de IA", sem personalidade. A regra:
+- **Retas contra curvas.** Formas geométricas claras: mandíbula em linhas retas, queixo marcado (pontudo em V, se o sketch tiver), topo da cabeça levemente achatado, mechas de cabelo grossas com ponta reta. Algumas partes bem redondas (olho, orelha) para contrastar.
+- **Mãos quadradas:** palma em bloco, dedos retos e grossos, nós angulosos, planos simplificados. Mão feminina com dedos mais afinados, puxando para o triangular. Quanto suavizar depende do filme e do personagem.
+- **Nomeie no prompt cada traço do sketch** (queixo, sobrancelha, sorriso torto, nariz), um por um, e escreva `keep its proportions and its personality, do not round or average them`.
+- No negativo: `generic AI animation face, rounded soft generic features, round chin, symmetrical face`.
+- Para mãos: `squarish blocky palms, thick straight fingers with squared tips, clear angular knuckles, simplified planes rather than realistic anatomy`; negativo `realistic rounded hands, veins, long thin fingers`.
+
 ## Elementos que nascem daqui
 
 | Elemento | De onde vem | Para que serve |
 |---|---|---|
 | `@AfLuzJanela` | grupo 1 | Interior de dia com mancha de sol, luz quente e sombra fria |
-| `@AfLapis` | grupo 3 | Grão de lápis e hachura na pele e no cabelo |
-| `@AfRosto` | grupos 3 e 4 | Rosto caricato e expressivo, no lugar do `@AfPersonagem` |
+| `@AfRosto` | grupos 2, 3 e 4 | Rosto caricato e geométrico, com a pele mista, no lugar do `@AfPersonagem` |
+| `@AfMaos` | grupos 2 e 4 | Mão quadrada com textura pintada |
 
-Os prompts desses três estão em `fichas.md`, seção "Elementos de estilo novos". Só gere depois da estimativa de custo e do ok da Bia.
+Todos aprovados e criados no Boia em 09/12/2026. O `@AfLapis` foi cancelado (ver grupo 3). Os prompts usados estão em `fichas.md`, seção "Elementos de estilo novos".

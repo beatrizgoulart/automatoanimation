@@ -85,12 +85,19 @@ No dialogue. Ambient sound only: <sons do lugar>.
 Avoid: <negativo fixo>, no dialogue, no talking, mouth closed
 ```
 
+## Custos: sempre em reais e créditos do Boia
+
+A Bia prefere ver o custo **em reais e em créditos do Boia**, não em dólar. O `estimate` devolve `brl` e `credits`: mostre esses dois. Referência (09/12/2026, 16:9 2K, 2 variações): GPT Image 2 alta R$3,62 / 12,4 créditos; Nano Banana Pro R$1,66 / 5,7; Seedream 5.0 Pro R$1,16 / 3,9; Seedream 5.0 Flash, 4 variações, ≈ R$0,46. A estimativa do GPT Image 2 e do Seedream Pro é aproximada (`approx: true`) e já saiu até 20% abaixo do cobrado: avise a margem.
+
+O Seedream recusa prompt acima de **3.000 caracteres** (sem cobrar). Mantenha o prompt fechado abaixo de ~2.200.
+
 ## Qual escolher
 
 | Preciso de… | Use |
 |---|---|
-| Imagem-mestre, imagem-chave, folha de personagem | Nano Banana Pro (teste em Nano Banana 2) |
-| Muitas variações rápidas para escolher | Seedream 5.0 Flash; refaça a escolhida no Pro ou no Nano Banana Pro |
+| Personagem, rosto, mãos, folha de personagem | **GPT Image 2 alta** (venceu o teste de 09/12: fiel ao sketch e pele de afresco) |
+| Imagem-mestre de cenário ou objeto | Seedream 5.0 Flash para explorar; Nano Banana Pro se precisar de 4K |
+| Muitas variações rápidas para escolher | Seedream 5.0 Flash (bom para cenário; fraco para personagem: generaliza o rosto) |
 | Capa, carrossel ou peça com texto escrito | GPT Image 2 |
 | Bloco de vídeo com os elementos | Seedance 2.5 (teste no Draft) |
 | Explorar ideias de visual com prompt vago | Seedream 5.0 Flash |
