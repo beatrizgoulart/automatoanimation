@@ -1,6 +1,6 @@
 ---
 name: affresco-prompts
-description: Escreve prompts fechados e consistentes de imagem e vídeo para o Affresco Studios, no estilo "3D em afresco" (animação 3D de longa com luz realista e superfície pintada como afresco recém-feito). Use sempre que a Bia pedir um prompt, uma cena, um quadro, uma imagem-chave, um plano de vídeo, uma ficha de personagem, uma ficha de direção de arte, uma imagem-mestre ou um teste de estilo para o Affresco, para os filmes do estúdio (ex. "Uma Só História"), para o canal infantil ou para qualquer geração no Boia, no Canva ou em ferramentas como Nano Banana, GPT Image, Midjourney, Seedance, Kling, Runway, Veo ou Higgsfield, mesmo que ela não diga "afresco" nem "Affresco". Use também para revisar ou aprovar um quadro gerado pelo checklist do estúdio.
+description: Escreve prompts fechados e consistentes de imagem e vídeo para o Affresco Studios, no estilo "3D em afresco" (animação 3D de longa com luz realista e superfície pintada como afresco recém-feito). Use sempre que a Bia pedir um prompt, uma cena, um quadro, uma imagem-chave, um plano de vídeo, uma ficha de personagem, uma ficha de direção de arte, uma imagem-mestre ou um teste de estilo para o Affresco, para os filmes do estúdio (ex. "Uma Só História"), para o canal infantil ou para qualquer geração no Boia, no Canva ou em ferramentas como Nano Banana, GPT Image, Midjourney, Seedance, Kling, Runway, Veo ou Higgsfield, mesmo que ela não diga "afresco" nem "Affresco". Use também para revisar ou aprovar um quadro gerado pelo checklist do estúdio, e para levar um filme pelo pipeline de produção: revisar o roteiro como diretor, decupar em blocos, listar os elementos (personagens, cenários, objetos) e escrever os prompts de vídeo em lote.
 ---
 
 # Affresco Studios: prompts fechados
@@ -12,12 +12,13 @@ Esta skill existe para uma coisa: **consistência**. A IA geradora não guarda o
 ## Fonte da verdade
 
 Esta skill resume dois guias do Notion da Bia:
-- **Affresco Studios: guia de estética** (v5.2, 08/12/2026): https://app.notion.com/p/42cbd3ce956b8153999eca48d173ac97
+- **Affresco Studios: guia de estética** (v6, 09/12/2026): https://app.notion.com/p/42cbd3ce956b8153999eca48d173ac97
 - **Affresco Studios: guia de direção** (v1.1, 08/12/2026): https://app.notion.com/p/42dbd3ce956b81829027cdce05b3b3fb
+- **Affresco Studios: pipeline de produção** (v1, 09/12/2026): https://app.notion.com/p/431bd3ce956b81798a67eb175c6e3bfb
 
 - **Moodboard "Estética 3D em Afresco"** no Canva (8 páginas, com as imagens de referência na pasta "Affresco – referências"): https://canva.link/k8i61xigvqsu5fh. É a referência visual do acabamento; o resumo dele está em `references/checklist.md`.
 
-Se o conector do Notion estiver disponível e o pedido for algo que vai virar geração de verdade, abra o guia de estética e confira a versão. Se for mais nova que a 5.2, siga o Notion e avise a Bia que a skill precisa ser atualizada. Quando os dois guias falarem da mesma coisa, o de estética manda na superfície (o afresco) e o de direção manda na luz, no mundo, na roupa e na história.
+Se o conector do Notion estiver disponível e o pedido for algo que vai virar geração de verdade, abra o guia de estética e confira a versão. Se for mais nova que a 6, siga o Notion e avise a Bia que a skill precisa ser atualizada. Quando os dois guias falarem da mesma coisa, o de estética manda na superfície (o afresco) e o de direção manda na luz, no mundo, na roupa e na história.
 
 ## Arquivos de referência (leia conforme a necessidade)
 
@@ -25,6 +26,7 @@ Se o conector do Notion estiver disponível e o pedido for algo que vai virar ge
 - `references/paletas.md`: paleta-base terra, variações por hora do dia, regras de cor. Leia quando o filme ainda não tiver ficha de direção de arte com paleta.
 - `references/direcao.md`: fotografia, lentes, direção de arte, figurino, roteiro e a estrutura de 1 minuto. Leia para cenas novas, roteiros e fichas.
 - `references/fichas.md`: modelos da ficha de direção de arte e da ficha de personagem, e os prompts das 4 imagens-mestre.
+- `references/pipeline.md`: as 8 etapas de um filme (roteiro de direção → blocos → elementos → personagens → cenários → vídeo em lote → pós), os nomes dos @, o prompt de vídeo em lote, o prompt de ajuste com etiquetas e a técnica da ponte. Leia sempre que a Bia trouxer um roteiro, pedir a lista de elementos ou os prompts de um filme inteiro.
 - `references/checklist.md`: checklist de aprovação de quadro e o que evitar. Leia ao revisar uma imagem gerada.
 - `references/ferramentas.md`: como encaixar o prompt em **Nano Banana Pro, GPT Image 2, Seedream 5.0 e Seedance 2.5** (ordem, tamanho, referências, onde vai o negativo, custo e modelo barato de teste). Leia sempre que souber em qual ferramenta a Bia vai gerar; se ela não disser, pergunte ou use a tabela "Qual escolher".
 
@@ -35,28 +37,29 @@ Um prompt fechado precisa de dados fechados. Antes de escrever, confira se você
 1. **O filme** e a sua **ficha de direção de arte** (sobretudo a paleta com hex). Sem ficha, proponha uma paleta a partir da hora do dia (`references/paletas.md`) e diga que é provisória.
 2. **O personagem** e o **texto fixo da ficha dele**, em inglês. Se já existe, cole igual, sem mudar uma vírgula: é isso que mantém o rosto e a roupa iguais entre os quadros. Se não existe, escreva uma descrição nova e marque como "proposta de texto fixo, aprovar antes de usar".
 3. **A emoção** da cena: o que a pessoa precisa sentir.
-4. **O tipo de saída:** imagem-chave (imagem) ou plano animado (vídeo a partir de imagem-chave aprovada).
+4. **O tipo de saída:** ficha de personagem, cenário ou objeto (elemento), imagem-chave, ou bloco de vídeo (com os elementos @ ou a imagem-chave aprovada).
 
 Se faltar algo que muda o resultado (por exemplo, a cena não diz quem é o personagem), pergunte de forma curta. Se for detalhe, preencha com o padrão do estúdio (dia, luz quente e natural, cotidiano vivido) e diga o que você assumiu.
 
 ## O molde (sempre nesta ordem)
 
-O prompt é escrito em **inglês**, em frases corridas, seguindo os campos abaixo. A explicação para a Bia é em português.
+O prompt é escrito em **inglês**, em frases corridas, seguindo os campos abaixo. A explicação para a Bia é em português. **O que mais importa vem primeiro**: o modelo dá mais peso ao começo do prompt (regra do workshop, 09/12).
 
 | # | Campo | Varia? | Como preencher |
 |---|---|---|---|
 | 0 | Emoção | (não entra no prompt) | Uma linha em português, acima do prompt: o que a pessoa precisa sentir |
-| 1 | Plano | varia | Enquadramento e ângulo. Aberto com cara de 35 mm para lugar; close com cara de 50 mm f/1.8 para rosto. Câmera na altura do personagem pequeno quando houver criança, bicho ou objeto |
-| 2 | Personagem | **fixo por personagem** | Texto fixo da ficha, com o figurino daquela folha. A forma vem do sketch (ver "Forma livre, pele fixa") |
-| 3 | Ação | varia | **Um** gesto pequeno e cotidiano, **um** movimento claro, legível em 2 segundos |
-| 4 | Lugar | varia | Lugar real e vivido, com sinais de vida no fundo (objetos de uso, gente ao longe, um bicho) |
+| 1 | Personagem | **fixo por personagem** | Texto fixo da ficha (ou o @ do elemento), com o figurino daquela folha. A forma vem do sketch (ver "Forma livre, pele fixa"). Em plano sem personagem, comece pelo Lugar |
+| 2 | Ação | varia | **Um** gesto pequeno e cotidiano, **um** movimento claro, legível em 2 segundos |
+| 3 | Lugar | varia | Lugar real e vivido, com sinais de vida no fundo (objetos de uso, gente ao longe, um bicho) |
+| 4 | Plano e lente | varia | Enquadramento, ângulo e lente: `35mm lens` nos abertos; `50mm lens, f/1.8` nos closes. Câmera na altura do personagem pequeno quando houver criança, bicho ou objeto |
 | 5 | Luz | varia dentro da regra | Hora do dia, de onde vem a luz, temperatura, direção, atmosfera (névoa, poeira, vapor). Padrão: dia, luz quente e natural |
 | 6 | Paleta | **fixa por filme** | `Palette:` + as cores da ficha do filme, com as sombras coloridas no fim |
-| 7 | Câmera | só em vídeo | Um movimento simples e com propósito (slow push-in, gentle pan, static) |
-| 8 | Assinatura de afresco | **fixa sempre** | Colar o bloco de `references/blocos-fixos.md` sem alterar |
-| 9 | Negativo | **fixo sempre** | Colar o bloco de `references/blocos-fixos.md` sem alterar. Filme sem fala: somar `no dialogue, no talking, mouth closed` |
+| 7 | Emoção no prompt | varia | `Mood:` + duas ou três palavras em inglês |
+| 8 | Câmera | só em vídeo | Um movimento simples e com propósito (slow push-in, gentle pan, static) |
+| 9 | Assinatura de afresco | **fixa sempre** | Colar o bloco de `references/blocos-fixos.md` sem alterar |
+| 10 | Avoid | **fixo sempre** | `Avoid:` + o negativo de `references/blocos-fixos.md`, sem alterar. Nenhuma ferramenta do Boia tem campo negativo. Filme sem fala: `No dialogue, no talking, mouth closed.` antes do `Avoid:` |
 
-Os blocos 8 e 9 terminam com o formato `vertical 9:16`. Só troque o formato se a Bia pedir outro (capa, horizontal), e diga que trocou.
+A assinatura termina com o formato `vertical 9:16`. Só troque o formato se a peça pedir outro (ficha de personagem, capa, horizontal), e diga que trocou.
 
 ## Formato da resposta
 
@@ -67,16 +70,13 @@ Responda sempre com esta estrutura, para a Bia copiar direto:
 **Emoção:** <o que a pessoa precisa sentir>
 
 **Prompt**
-<blocos 1 a 8 em inglês, num bloco de código só>
+<campos 1 a 10 em inglês, num bloco de código só, terminando em Avoid:>
 
-**Negativo**
-<bloco 9 em um bloco de código>
-
-**Anexar:** sketch da Bia · @AfFolhaEstilo (ou as referências @Af disponíveis) · ficha do personagem · imagem-chave aprovada (se for vídeo)
+**Anexar:** sketch da Bia · @AfFolhaEstilo (ou as referências @Af disponíveis) · ficha ou @ do personagem · imagem-chave aprovada (se houver)
 **O que assumi:** <só se assumiu algo>
 ```
 
-Se a Bia pedir várias cenas, repita a estrutura por cena e mantenha idênticos, entre elas, o texto do personagem, a paleta, a assinatura e o negativo. Essa repetição é o objetivo, não um defeito.
+Se a Bia pedir várias cenas, repita a estrutura por cena e mantenha idênticos, entre elas, o texto do personagem, a paleta, a assinatura e o `Avoid:`. Essa repetição é o objetivo, não um defeito.
 
 ## Regras que tornam o prompt "do Affresco"
 
@@ -108,13 +108,13 @@ Como isso entra no prompt:
 3. **As referências @Af são de superfície, não de forma.** Ao anexá-las, diga na frase: `use the attached style references only for surface, color, brushwork and lighting, not for face or body shape`. Isso evita que a IA copie o rosto da imagem-mestre para todos os personagens.
 4. Dentro de **um mesmo filme**, o personagem mantém a forma da ficha dele (consistência de personagem). Entre filmes, a forma é livre.
 
-## Vídeo: sempre a partir de imagem-chave
+## Vídeo: por elementos, em blocos
 
-Plano principal nunca nasce só de texto. Primeiro gera e aprova a imagem-chave; depois anima a partir dela (imagem para vídeo). No prompt de vídeo:
-- mantenha personagem, lugar, luz, paleta, assinatura e negativo iguais aos da imagem-chave;
-- descreva **um** movimento do personagem e **um** movimento de câmera;
+O filme é gerado **por elementos**, não quadro a quadro: personagens, cenários e objetos aprovados viram @ no Boia, e o vídeo sai em blocos de 10–15 s no Seedance 2.5, escritos juntos (em lote) para manter a continuidade. Planos-chave que precisam de composição exata (capa, plano final) partem de uma imagem-chave aprovada. Vídeo nunca nasce só de texto. Detalhes e modelo em `references/pipeline.md`. Em todo bloco:
+- mantenha personagem, lugar, luz, paleta, assinatura e `Avoid:` iguais aos dos elementos;
+- um gesto claro por trecho da linha do tempo e **um** movimento de câmera por plano;
 - personagem no terço central do quadro vertical 9:16;
-- ritmo ágil: nada de contemplação parada.
+- ritmo ágil: planos calmos, mas sempre com um gesto acontecendo.
 
 ## Geração no Boia: custo antes de tudo
 
@@ -133,12 +133,8 @@ Pedido: "Faz o prompt da Rute no campo, de Uma Só História."
 
 **Prompt**
 ```
-Medium wide shot, low angle. Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress, gathers barley stalks into the fold of her dress, pausing to wipe her forehead and smile when she finds a full bundle left on the ground. A barley field at early morning, reapers working in the background, a donkey nibbling the stalks, distant stone village. Low warm sun from the left, long soft shadows, dust in the light. Palette: lime white, pale ochre, golden barley, sage, pale blue sky, blue shadows. stylized 3D animated feature film, sculpted forms following the character's own shape language, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, vertical 9:16
-```
-
-**Negativo**
-```
-glossy plastic, shiny skin, smooth CG render, neon colors, oversaturated, HDR, harsh contrast, dark, gloomy, washed out, pale colors, pure black shadows, black outlines, cracked or aged fresco, weathered, ruins, sepia, pixel art, voxel, low poly, photorealistic, generic AI look, perfect symmetrical face, heavy bokeh, lens flare, text, watermark, logo, no dialogue, no talking, mouth closed
+Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress, gathers barley stalks into the fold of her dress, pausing to wipe her forehead and smile when she finds a full bundle left on the ground. A barley field at early morning, reapers working in the background, a donkey nibbling the stalks, distant stone village. Medium wide shot, low angle, 35mm lens. Low warm sun from the left, long soft shadows, dust in the light. Palette: lime white, pale ochre, golden barley, sage, pale blue sky, blue shadows. Mood: quiet gratitude, a small surprise of kindness. stylized 3D animated feature film, sculpted forms following the character's own shape language, appealing expressive characters, physically realistic cinematic lighting with soft bounce light and atmospheric depth, every surface hand-painted like a freshly made buon fresco on lime plaster: matte chalky pigment soaked into fine plaster grain, fine directional hatching brushstrokes modeling skin and fabric, broad mottled wash strokes on walls and sky, soft broken edges, no outlines, lifted shadows never pure black, brightest highlights in warm lime white, freshly painted not aged, vertical 9:16. No dialogue, no talking, mouth closed.
+Avoid: glossy plastic, shiny skin, smooth CG render, neon colors, oversaturated, HDR, harsh contrast, dark, gloomy, washed out, pale colors, pure black shadows, black outlines, cracked or aged fresco, weathered, ruins, sepia, pixel art, voxel, low poly, photorealistic, generic AI look, perfect symmetrical face, heavy bokeh, lens flare, text, watermark, logo
 ```
 
 **Anexar:** sketch da Bia da Rute · @AfFolhaEstilo · ficha da Rute

@@ -1,6 +1,6 @@
 # Paletas
 
-Fonte: guia de estética v5.1, seção 3. Cada filme tem a sua paleta, escolhida pela hora do dia e pela emoção da história. A paleta entra pelo prompt (campo `Palette:`), nunca pela folha de estilo.
+Fonte: guia de estética v6, seção 3. Cada filme tem a sua paleta, escolhida pela hora do dia e pela emoção da história. A paleta entra pelo prompt (campo `Palette:`), nunca pela folha de estilo.
 
 ## Regras que valem sempre
 

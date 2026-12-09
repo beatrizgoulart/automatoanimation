@@ -1,6 +1,6 @@
 # Fichas e imagens-mestre
 
-Fonte: guia de estética v5.1, seções 4 e 5.
+Fonte: guia de estética v6, seções 4 e 5.
 
 ## Ficha de direção de arte (uma por filme, antes de gerar qualquer imagem)
 
@@ -14,36 +14,59 @@ Fonte: guia de estética v5.1, seções 4 e 5.
 
 Quando montar uma ficha nova, entregue também a **linha `Palette:` pronta**, para ser colada igual em todos os prompts do filme.
 
-## Ficha de personagem (character sheet)
+## Ficha de personagem v2 (character sheet, 09/12)
 
 - Parte do **sketch da Bia** → a IA gera a versão 3D em afresco. O sketch é a base de todo personagem e define a forma (redonda, quadrada, triangular ou mistura). A forma é livre entre filmes; a pele de afresco é sempre a mesma.
-- Giro: frente, 3/4, perfil e costas, numa mesma folha.
-- 6 expressões: neutro, alegria, tristeza, surpresa, cansaço, ternura.
-- Uma folha por figurino.
+- **Folha 1, corpo e rosto (5 vistas):** corpo de frente **sem cabeça** (cortado no pescoço, para a IA não inventar um segundo rosto) · corpo de costas · corpo de perfil · close da cabeça de frente · close da cabeça de perfil. É a estrutura que funcionou no teaser do Advento, mais o close de perfil.
+- **Folha 2, 6 expressões:** neutro, alegria, tristeza, surpresa, cansaço, ternura, a partir do close aprovado.
+- **Fundo cinza liso**, não reboco: a textura do fundo não pode grudar no personagem.
+- Uma folha por figurino (figurino novo = elemento novo).
 - **Texto fixo de descrição em inglês**, sempre o mesmo, colado em todo prompt.
+- **Anexos:** sketch da Bia como `image 1`; @AfPele e @AfFormaLuz só para superfície e luz. Modelo: Nano Banana Pro, 16:9.
 
 Modelo do texto fixo (1 a 2 frases, nesta ordem): nome, idade/tipo, linguagem de forma do corpo e do rosto (redonda, quadrada, angular), pele, cabelo, figurino com tecido e cor da paleta.
 
 > Ruth, a young Moabite woman with warm olive skin, dark braided hair under a faded terracotta headscarf and a simple undyed linen dress
 
-Prompt de folha de personagem (preencher e somar assinatura + negativo, trocando o formato para `horizontal 16:9`):
+**Folha 1** (preencher; a assinatura vai com `horizontal 16:9`):
 
 ```
-Character turnaround sheet on a plain lime-white plaster background: <texto fixo do personagem>, shown front, three-quarter, profile and back views in a row, full body, same scale, neutral standing pose, plus a row of six head close-ups with expressions: neutral, joy, sadness, surprise, tiredness, tenderness. Even soft morning light from the left. Palette: <linha da paleta do filme>.
+Character reference sheet, five views of the same character side by side on one wide canvas, plain solid medium-grey studio background, soft even light from the front-left, a soft contact shadow under the feet, no scenery, no text, no labels.
+From left to right:
+1) Full body, front view, cropped at the neck so the head is out of frame, standing straight, arms relaxed at the sides, feet visible, showing the whole costume.
+2) Full body, back view, same pose.
+3) Full body, exact side profile facing left, same pose.
+4) Head-and-shoulders close-up, front view, neutral relaxed expression, eyes to camera.
+5) Head-and-shoulders close-up, exact side profile facing left, same expression.
+The character: <texto fixo do personagem>, following the shapes and proportions of image 1. Use the other attached images only for surface, color, brushwork and lighting, not for face or body shape.
+Same character, same proportions, same costume and colors in every view; all full-body views share the same scale.
+Palette: <linha da paleta do filme>.
+<assinatura de afresco, com horizontal 16:9>
+Avoid: <negativo>, extra characters, different outfits between views, cropped feet, text, labels.
+```
+
+**Folha 2, expressões** (anexar o close aprovado como `image 1`):
+
+```
+Expression sheet of the same character as image 1, six head-and-shoulders close-ups in a 3 by 2 grid, all front view at the same size, plain solid medium-grey background, soft even light from the front-left, no text, no labels. Top row: neutral, joy, sadness. Bottom row: surprise, tiredness, tenderness. Acting through the eyes, brows and mouth, never exaggerated grimaces; same face, hair and costume in every panel.
+The character: <texto fixo do personagem>.
+Palette: <linha da paleta do filme>.
+<assinatura de afresco, com horizontal 16:9>
+Avoid: <negativo>, different faces between panels, text, labels.
 ```
 
 ## Imagens-mestre (folha de estilo Affresco)
 
-Quatro imagens em paleta neutra (manhã), aprovadas uma vez e anexadas em toda geração. Sem sketch, só prompt e moodboard (exceto o rosto, que usa sketch da Bia). Gerar 4 variações de cada e aprovar pelo checklist. Somar a cada uma a assinatura e o negativo.
+Quatro imagens em paleta neutra (manhã), aprovadas uma vez e anexadas em toda geração. Sem sketch, só prompt e moodboard (exceto o rosto, que usa sketch da Bia). Gerar 4 variações de cada e aprovar pelo checklist. Somar a cada uma a assinatura e, no fim, `Avoid:` com o negativo.
 
-**1. Rosto em close** (com sketch da Bia; anexar rostos de Arcane e um Giotto)
+**1. Rosto em close** (com sketch da Bia; anexar @AfPele e @AfSuperficie)
 ```
 Close-up portrait, eye level. A woman in her thirties with warm olive skin, a few freckles, dark hair loosely tied back, a simple undyed linen collar, looking slightly off camera with a quiet, gentle half-smile, as if listening to someone she loves. Face natural and slightly asymmetrical. Plain lime-white plaster wall behind her, softly out of focus. Soft morning window light from the left, gentle warm bounce light on the shadow side, a few dust motes in the air. Palette: lime white, pale ochre, warm sienna skin tones, sage, pale blue-grey shadows. Fine parallel hatching clearly visible on cheek, nose and neck where light turns to shadow.
 ```
 
 **2. Mãos segurando um tecido** (anexar o manto e o detalhe da Lamentação)
 ```
-Close-up of two adult hands, gently gathering a fold of heavy undyed linen cloth draped over one forearm, fingers pressing softly into the fabric, deep soft folds falling below. The edge of a wooden table and a lime-white wall behind. Soft morning light from the upper left, warm bounce light from the table. Palette: lime white, cream stone, pale ochre, warm sienna skin, a faded terracotta stripe along the cloth edge, blue-grey shadows inside the folds. Fine directional hatching following the curve of every fold and knuckle, like the draped mantles in Giotto's frescoes.
+Close-up of two adult hands, gently gathering a fold of heavy undyed linen cloth draped over one forearm, fingers pressing softly into the fabric, deep soft folds falling below. The edge of a wooden table and a lime-white wall behind. Soft morning light from the upper left, warm bounce light from the table. Palette: lime white, cream stone, pale ochre, warm sienna skin, a faded terracotta stripe along the cloth edge, blue-grey shadows inside the folds. Fine directional hatching following the curve of every fold and knuckle, like softly painted fresco drapery.
 ```
 
 **3. Parede e céu** (anexar o reboco e um Piero della Francesca)

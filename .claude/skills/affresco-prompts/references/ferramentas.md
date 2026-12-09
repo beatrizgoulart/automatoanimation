@@ -62,12 +62,12 @@ Os preços mudam: rode sempre `estimate` no Boia e mostre o valor à Bia antes d
 
 ## Seedance 2.5 (vídeo, ByteDance)
 
-**É o vídeo principal do estúdio.** Sempre a partir de uma imagem-chave aprovada (veja "Vídeo a partir de imagem-chave" no SKILL.md).
+**É o vídeo principal do estúdio.** Gera por elementos, em blocos de 10–15 s escritos em lote (veja `pipeline.md`); planos-chave podem partir de uma imagem-chave aprovada.
 
 - **Ordem** *(terceiros, e coincide com a doc ligada à ByteDance)*: `Sujeito → Ação → Referências → Linha do tempo → Câmera → Áudio`. Depois, a assinatura e `Avoid:`.
 - **Referências com @ e com função** (sintaxe do Seedance): `@Image1 is the first frame`, `@Image2 is the character reference`, `@Video1 only for camera movement, do not copy its subject or place`. **Não descreva de novo** o que a referência já mostra: isso puxa o vídeo para longe dela. No Boia, os elementos `@Af…` entram como imagens; diga a função de cada um.
 - **Um movimento de câmera e uma lente por plano.** Vocabulário que ele entende: `slow dolly in`, `dolly out`, `pan left/right`, `tilt up/down`, `tracking shot`, `crane up`, `orbit`, `static camera`. Some à lente: `50mm lens look`, `35mm look`.
-- **Linha do tempo:** para planos de mais de 5 s, divida em trechos: `[0–2s] … [2–5s] …`. Um gesto claro por trecho. Os Reels do Affresco usam planos curtos (4–6 s); 30 s é o limite, não a meta.
+- **Linha do tempo:** para planos de mais de 5 s, divida em trechos: `[0–2s] … [2–5s] …`. Um gesto claro por trecho. Os blocos do Affresco têm 10–15 s, com planos internos de 3–5 s; 30 s é o limite, não a meta.
 - **Áudio:** o Seedance gera som. O Affresco é **sem fala**: escreva `No dialogue. Ambient sound only: <sons do lugar>.` e mantenha `no dialogue, no talking, mouth closed` no `Avoid:`. Se a música vai na edição, acrescente `no music`.
 - **Personagens:** até ~8 por cena funcionam *(terceiros)*; para o Affresco, 1 a 3 é o ideal.
 - **Custo:** teste no **Seedance 2.5 Draft** (480p, ~metade do preço). Aprovou o movimento? Gere em 1080p com o mesmo prompt.
@@ -92,5 +92,6 @@ Avoid: <negativo fixo>, no dialogue, no talking, mouth closed
 | Imagem-mestre, imagem-chave, folha de personagem | Nano Banana Pro (teste em Nano Banana 2) |
 | Muitas variações rápidas para escolher | Seedream 5.0 Flash; refaça a escolhida no Pro ou no Nano Banana Pro |
 | Capa, carrossel ou peça com texto escrito | GPT Image 2 |
-| Vídeo de um plano | Seedance 2.5 (teste no Draft) |
+| Bloco de vídeo com os elementos | Seedance 2.5 (teste no Draft) |
+| Explorar ideias de visual com prompt vago | Seedream 5.0 Flash |
 | Corrigir um vídeo pronto | Seedance 2.5 Edit |

@@ -1,6 +1,6 @@
 # Checklist de aprovação de quadro
 
-Fonte: guia de estética v5.1 (seção 8) + guia de direção v1.1 (seção 6). Ao revisar, responda item por item com ✅ / ⚠️ / ❌ e, para cada ⚠️ ou ❌, diga qual trecho do prompt mudar.
+Fonte: guia de estética v6 (seção 8) + guia de direção v1.1 (seção 6). Ao revisar, responda item por item com ✅ / ⚠️ / ❌ e, para cada ⚠️ ou ❌, diga qual trecho do prompt mudar.
 
 ## Superfície (estética)
 
