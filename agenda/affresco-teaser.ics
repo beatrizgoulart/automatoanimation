@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Affresco//Teaser//PT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:affresco-teaser-0@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Feed pessoal: post do advento sobre espera
+DESCRIPTION:Reflexão do advento (espera e preparo). Fechar com: "Eu também estou esperando uma coisa nascer. Logo eu conto." Regra até 20/12: mostrar o lápis\, guardar o afresco e não revelar o nome.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affresco-teaser-1@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:Stories: mesa de trabalho + enquete
+DESCRIPTION:Mesa\, papel\, lápis\, sem mostrar o desenho inteiro. Enquete: "Vocês querem saber no que eu estou trabalhando?"
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affresco-teaser-2@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Stories: timelapse dos sketches
+DESCRIPTION:Timelapse/close da mão desenhando. Só recortes do personagem (olho\, mão\, cabelo). Guardar material para os stories até o dia 20.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affresco-teaser-3@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:Stories: caixinha "limão da sua vida"
+DESCRIPTION:Caixinha: "Se você pudesse transformar um limão da sua vida numa história…". Responder nos dias seguintes com fundo de sketch.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affresco-teaser-4@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261219
+SUMMARY:Feed (opcional): sketch em lápis
+DESCRIPTION:Sketch em lápis\, sem cor. Legenda: "Todo filme começa assim. Dia 20 eu conto o resto."
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affresco-teaser-5@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Stories: contagem regressiva p/ dia 20
+DESCRIPTION:Sticker de contagem regressiva. Conferir @affrescofilms pronto (conta profissional\, nome\, bio).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affresco-teaser-6@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:LANÇAMENTO: carrossel Nasceu o Affresco
+DESCRIPTION:Carrossel em collab no feed. Stories: repostar e mandar seguir o @affrescofilms. Agora pode mostrar o afresco.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affresco-teaser-7@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261223
+SUMMARY:Stories: bastidor de Uma Só História
+DESCRIPTION:Bastidores sem entregar o filme + contagem regressiva para 23/12.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affresco-teaser-8@local
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Primeiro filme: Uma Só História
+DESCRIPTION:Publicar no @affrescofilms em collab com o perfil pessoal. Stories nos dois perfis.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
