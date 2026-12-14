@@ -9,9 +9,9 @@
  * 4. Autorize o acesso quando o Google pedir (é a sua própria conta criando o formulário).
  * 5. Abra "Registro de execução": lá aparecem os links do formulário, da edição e da planilha.
  */
-// Formulário e planilha já criados pelo Claude no seu Drive (14/12/2026).
-var ID_FORMULARIO = '1m53NBarVOgUx266xwzaVuhQXbbVMKvLtZevSocuR8n4';
-var ID_PLANILHA = '1dWanJkEWEoe_5z31xxyOCmF0Dd9H6p39Nf-NFjBd2a0';
+// Formulário e planilha que valem (criados e preenchidos em 14/12/2026).
+var ID_FORMULARIO = '169Xjg-m6Mct5U0ICCPMVvume5m-VB6QKnKtJdiiqogE';
+var ID_PLANILHA = '19BIfZj89-acGxipmH6DPhK5o4ke-Yv9x4MDNb7qqDhw';
 
 function criarFormulario() {
   var form = FormApp.openById(ID_FORMULARIO);
