@@ -1,6 +1,6 @@
 /**
- * Cria o formulário "Comece seu filme com o Affresco" no Google Forms
- * e liga as respostas a uma planilha nova.
+ * Preenche o formulário "Comece seu filme com o Affresco" no Google Forms
+ * e liga as respostas à planilha (os dois já existem no seu Drive).
  *
  * Como usar:
  * 1. Abra script.google.com (logada na conta Google do Affresco) e clique em "Novo projeto".
@@ -9,8 +9,16 @@
  * 4. Autorize o acesso quando o Google pedir (é a sua própria conta criando o formulário).
  * 5. Abra "Registro de execução": lá aparecem os links do formulário, da edição e da planilha.
  */
+// Formulário e planilha já criados pelo Claude no seu Drive (14/12/2026).
+var ID_FORMULARIO = '1m53NBarVOgUx266xwzaVuhQXbbVMKvLtZevSocuR8n4';
+var ID_PLANILHA = '1dWanJkEWEoe_5z31xxyOCmF0Dd9H6p39Nf-NFjBd2a0';
+
 function criarFormulario() {
-  var form = FormApp.create('Comece seu filme com o Affresco');
+  var form = FormApp.openById(ID_FORMULARIO);
+  if (form.getItems().length > 0) {
+    throw new Error('O formulário já tem perguntas. Ele já foi preenchido: não precisa rodar de novo.');
+  }
+  form.setTitle('Comece seu filme com o Affresco');
 
   form.setDescription(
     'Que bom ter você aqui! Conte a sua história e eu preparo uma proposta sob medida.\n\n' +
@@ -174,7 +182,7 @@ function criarFormulario() {
     .setRequired(false);
 
   // Planilha de respostas
-  var planilha = SpreadsheetApp.create('Respostas – Comece seu filme (Affresco)');
+  var planilha = SpreadsheetApp.openById(ID_PLANILHA);
   form.setDestination(FormApp.DestinationType.SPREADSHEET, planilha.getId());
 
   Logger.log('Link para os clientes: ' + form.shortenFormUrl(form.getPublishedUrl()));
