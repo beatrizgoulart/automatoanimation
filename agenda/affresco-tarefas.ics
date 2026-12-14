@@ -1,0 +1,461 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Affresco Studios//Tarefas//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Affresco – Tarefas
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:42ebd3ce956b812c8222f813dac48299-2026-12-14@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[Filmes] Gravar a narração de Uma Só História
+DESCRIPTION:Projeto: Uma Só História\nTipo: Produção\nNo Notion: http
+ s://www.notion.so/42ebd3ce956b812c8222f813dac48299
+URL:https://www.notion.so/42ebd3ce956b812c8222f813dac48299
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Gravar a narração de Uma Só História
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Gravar a narração de Uma Só História
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b813e97dbfbb890e13991-2026-12-14@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[Instagram] Criar o formulário "Comece seu filme" (Google Forms)
+  para o link da bio do @affrescofilms
+DESCRIPTION:Projeto: Lançamento do Affresco\nTipo: Perfil\nNo Notion: ht
+ tps://www.notion.so/430bd3ce956b813e97dbfbb890e13991
+URL:https://www.notion.so/430bd3ce956b813e97dbfbb890e13991
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Criar o formulário "Comece seu filme" (Google Forms
+ ) para o link da bio do @affrescofilms
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Criar o formulário "Comece seu filme" (Google Forms) p
+ ara o link da bio do @affrescofilms
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:433bd3ce956b81b78e76e6b1aebc11cd-2026-12-14@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[Instagram] Stories pessoal: caixinha de perguntas "Se você pude
+ sse transformar um limão da sua vida numa história…"
+DESCRIPTION:Projeto: Lançamento do Affresco\nTipo: Stories\nNo Notion: h
+ ttps://www.notion.so/433bd3ce956b81b78e76e6b1aebc11cd
+URL:https://www.notion.so/433bd3ce956b81b78e76e6b1aebc11cd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Stories pessoal: caixinha de perguntas "Se você pud
+ esse transformar um limão da sua vida numa história…"
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Stories pessoal: caixinha de perguntas "Se você pudess
+ e transformar um limão da sua vida numa história…"
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b81bfab02d8cd072698c1-2026-12-15@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[Instagram] @affrescofilms: configurar os links da bio e os botõ
+ es de contato
+DESCRIPTION:Projeto: Lançamento do Affresco\nTipo: Perfil\nNo Notion: ht
+ tps://www.notion.so/430bd3ce956b81bfab02d8cd072698c1
+URL:https://www.notion.so/430bd3ce956b81bfab02d8cd072698c1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: @affrescofilms: configurar os links da bio e os bot
+ ões de contato
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: @affrescofilms: configurar os links da bio e os botões
+  de contato
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42ebd3ce956b8191a8ebf06dc964cfd4-2026-12-16@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[Filmes] Gerar as imagens-chave das cenas de Uma Só História
+DESCRIPTION:Projeto: Uma Só História\nTipo: Produção\nNo Notion: http
+ s://www.notion.so/42ebd3ce956b8191a8ebf06dc964cfd4
+URL:https://www.notion.so/42ebd3ce956b8191a8ebf06dc964cfd4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Gerar as imagens-chave das cenas de Uma Só Históri
+ a
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Gerar as imagens-chave das cenas de Uma Só História
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b81ad83e1dc59daa4f71e-2026-12-17@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[Instagram] @affrescofilms: criar as capas dos destaques (Filmes\
+ , Bastidores\, Sobre\, Orçamento)
+DESCRIPTION:Projeto: Lançamento do Affresco\nTipo: Perfil\nNo Notion: ht
+ tps://www.notion.so/430bd3ce956b81ad83e1dc59daa4f71e
+URL:https://www.notion.so/430bd3ce956b81ad83e1dc59daa4f71e
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: @affrescofilms: criar as capas dos destaques (Filmes
+ \, Bastidores\, Sobre\, Orçamento)
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: @affrescofilms: criar as capas dos destaques (Filmes\, 
+ Bastidores\, Sobre\, Orçamento)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:433bd3ce956b814389ecf5e631e7df8b-2026-12-17@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[Instagram] Feed pessoal (opcional): sketch em lápis "Todo filme
+  começa assim. Dia 20 eu conto o resto."
+DESCRIPTION:Projeto: Uma Só História\nTipo: Post\nNo Notion: https://ww
+ w.notion.so/433bd3ce956b814389ecf5e631e7df8b
+URL:https://www.notion.so/433bd3ce956b814389ecf5e631e7df8b
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Feed pessoal (opcional): sketch em lápis "Todo film
+ e começa assim. Dia 20 eu conto o resto."
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Feed pessoal (opcional): sketch em lápis "Todo filme c
+ omeça assim. Dia 20 eu conto o resto."
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42ebd3ce956b81239ed7f461d6d1a70f-2026-12-19@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[Filmes] Animar as cenas de Uma Só História
+DESCRIPTION:Projeto: Uma Só História\nTipo: Produção\nNo Notion: http
+ s://www.notion.so/42ebd3ce956b81239ed7f461d6d1a70f
+URL:https://www.notion.so/42ebd3ce956b81239ed7f461d6d1a70f
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Animar as cenas de Uma Só História
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Animar as cenas de Uma Só História
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:433bd3ce956b8195ac5dd5e9229f48f2-2026-12-19@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[Instagram] Stories pessoal: contagem regressiva para o dia 20 + 
+ deixar @affrescofilms pronto
+DESCRIPTION:Projeto: Lançamento do Affresco\nTipo: Stories\nNo Notion: h
+ ttps://www.notion.so/433bd3ce956b8195ac5dd5e9229f48f2
+URL:https://www.notion.so/433bd3ce956b8195ac5dd5e9229f48f2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Stories pessoal: contagem regressiva para o dia 20 +
+  deixar @affrescofilms pronto
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Stories pessoal: contagem regressiva para o dia 20 + de
+ ixar @affrescofilms pronto
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b813291a2e4bfb97c7710-2026-12-20@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[Marca e identidade] Animar a vinheta do logo
+DESCRIPTION:Projeto: Identidade visual\nTipo: Design\nNo Notion: https://
+ www.notion.so/430bd3ce956b813291a2e4bfb97c7710
+URL:https://www.notion.so/430bd3ce956b813291a2e4bfb97c7710
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Animar a vinheta do logo
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Animar a vinheta do logo
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b818aaebaf6d5c1746ec5-2026-12-20@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[Instagram] Publicar o carrossel de estreia "Nasceu o Affresco" (
+ collab com o perfil pessoal)
+DESCRIPTION:Projeto: Lançamento do Affresco\nTipo: Post\nNo Notion: http
+ s://www.notion.so/430bd3ce956b818aaebaf6d5c1746ec5
+URL:https://www.notion.so/430bd3ce956b818aaebaf6d5c1746ec5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Publicar o carrossel de estreia "Nasceu o Affresco" 
+ (collab com o perfil pessoal)
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Publicar o carrossel de estreia "Nasceu o Affresco" (co
+ llab com o perfil pessoal)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:433bd3ce956b8182beddd2f8dab35626-2026-12-20@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[Instagram] Stories no dia do lançamento: repostar o carrossel e
+  mandar seguir o @affrescofilms
+DESCRIPTION:Projeto: Lançamento do Affresco\nTipo: Stories\nNo Notion: h
+ ttps://www.notion.so/433bd3ce956b8182beddd2f8dab35626
+URL:https://www.notion.so/433bd3ce956b8182beddd2f8dab35626
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Stories no dia do lançamento: repostar o carrossel 
+ e mandar seguir o @affrescofilms
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Stories no dia do lançamento: repostar o carrossel e m
+ andar seguir o @affrescofilms
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42ebd3ce956b816ca3f9f1725a9ea7f6-2026-12-21@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[Filmes] Editar e colocar a trilha em Uma Só História
+DESCRIPTION:Projeto: Uma Só História\nTipo: Produção\nNo Notion: http
+ s://www.notion.so/42ebd3ce956b816ca3f9f1725a9ea7f6
+URL:https://www.notion.so/42ebd3ce956b816ca3f9f1725a9ea7f6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Editar e colocar a trilha em Uma Só História
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Editar e colocar a trilha em Uma Só História
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:433bd3ce956b810dbbd8caa3b9be66d0-2026-12-21@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[Instagram] Stories pessoal: bastidor de Uma Só História + lemb
+ rete do filme (23/12)
+DESCRIPTION:Projeto: Uma Só História\nTipo: Stories\nNo Notion: https:/
+ /www.notion.so/433bd3ce956b810dbbd8caa3b9be66d0
+URL:https://www.notion.so/433bd3ce956b810dbbd8caa3b9be66d0
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Stories pessoal: bastidor de Uma Só História + lem
+ brete do filme (23/12)
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Stories pessoal: bastidor de Uma Só História + lembre
+ te do filme (23/12)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42ebd3ce956b81e485ede2dc2e945fcd-2026-12-22@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[Filmes] Revisão final\, legendas e capa de Uma Só História
+DESCRIPTION:Projeto: Uma Só História\nTipo: Produção\nNo Notion: http
+ s://www.notion.so/42ebd3ce956b81e485ede2dc2e945fcd
+URL:https://www.notion.so/42ebd3ce956b81e485ede2dc2e945fcd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Revisão final\, legendas e capa de Uma Só Históri
+ a
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Revisão final\, legendas e capa de Uma Só História
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b81819b0dedefcdb75939-2026-12-22@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[Instagram] Agendar o Reel de Uma Só História para 23/12 (colla
+ b\, capa\, legenda\, legendas automáticas)
+DESCRIPTION:Projeto: Uma Só História\nTipo: Reels\nNo Notion: https://w
+ ww.notion.so/430bd3ce956b81819b0dedefcdb75939
+URL:https://www.notion.so/430bd3ce956b81819b0dedefcdb75939
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Agendar o Reel de Uma Só História para 23/12 (coll
+ ab\, capa\, legenda\, legendas automáticas)
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Agendar o Reel de Uma Só História para 23/12 (collab\
+ , capa\, legenda\, legendas automáticas)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b8184ac59c42c059577a8-2026-12-22@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[Instagram] Revisão final dos dois perfis antes do lançamento
+DESCRIPTION:Projeto: Lançamento do Affresco\nTipo: Perfil\nNo Notion: ht
+ tps://www.notion.so/430bd3ce956b8184ac59c42c059577a8
+URL:https://www.notion.so/430bd3ce956b8184ac59c42c059577a8
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Revisão final dos dois perfis antes do lançamento
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Revisão final dos dois perfis antes do lançamento
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:433bd3ce956b811a93a4ce234a5c611d-2026-12-23@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:[Instagram] Postar / lançar Uma Só História nos dois perfis
+DESCRIPTION:Projeto: Uma Só História\nTipo: Reels\nNo Notion: https://w
+ ww.notion.so/433bd3ce956b811a93a4ce234a5c611d
+URL:https://www.notion.so/433bd3ce956b811a93a4ce234a5c611d
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Postar / lançar Uma Só História nos dois perfis
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Postar / lançar Uma Só História nos dois perfis
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b81108ddef6cbef5358dc-2026-12-28@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[Marca e identidade] Escolher com o Claude os roteiros da primeir
+ a leva
+DESCRIPTION:Projeto: Decisões de marca\nTipo: Decisão\nNo Notion: https
+ ://www.notion.so/430bd3ce956b81108ddef6cbef5358dc
+URL:https://www.notion.so/430bd3ce956b81108ddef6cbef5358dc
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Escolher com o Claude os roteiros da primeira leva
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Escolher com o Claude os roteiros da primeira leva
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:430bd3ce956b81f983e5ec6b6735e11f-2026-12-28@affresco-tarefas
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[Marca e identidade] Desenhar o selo Affresco Filmes
+DESCRIPTION:Projeto: Identidade visual\nTipo: Design\nNo Notion: https://
+ www.notion.so/430bd3ce956b81f983e5ec6b6735e11f
+URL:https://www.notion.so/430bd3ce956b81f983e5ec6b6735e11f
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã: Desenhar o selo Affresco Filmes
+TRIGGER:-PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje: Desenhar o selo Affresco Filmes
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
